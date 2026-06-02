@@ -31,10 +31,10 @@ const Header: React.FC<{ onSearchChange: (e: React.ChangeEvent<HTMLInputElement>
         <span className={styles['bell-icon']}><FiBell /></span>
         <div className={styles['user-profile']}>
           <div className={styles['user-profile__avatar']}>
-            AD
+            II
           </div>
           <span className={styles['user-profile__name']}>
-            Adedeji <FiChevronDown size={14} />
+            Ikenna <FiChevronDown size={14} />
           </span>
         </div>
       </nav>

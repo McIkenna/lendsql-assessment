@@ -15,8 +15,8 @@ describe('Header', () => {
     expect(screen.getByPlaceholderText(/search for anything/i)).toBeInTheDocument();
     expect(screen.getByRole('button')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /docs/i })).toHaveAttribute('href', '#docs');
-    expect(screen.getByText('AD')).toBeInTheDocument();
-    expect(screen.getByText(/adedeji/i)).toBeInTheDocument();
+    expect(screen.getByText('II')).toBeInTheDocument();
+    expect(screen.getByText(/ikenna/i)).toBeInTheDocument();
   });
 
   it('calls callbacks when typing in the search input and clicking the search button', async () => {
