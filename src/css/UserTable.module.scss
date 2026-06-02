@@ -1,0 +1,365 @@
+@use "sass:color";
+@use '../css/variables' as *;
+.tableWrapper {
+  background: $white;
+  border: 1px solid rgba(33, 63, 125, 0.06);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-family: $font-family-primary;
+
+  thead {
+    tr {
+      border-bottom: 1px solid rgba(33, 63, 125, 0.06);
+    }
+
+    th {
+      padding: 20px 16px;
+      text-align: left;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: $text-body;
+      white-space: nowrap;
+
+      .th-content {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+
+        .filter-icon {
+          font-size: 18px;
+          opacity: 1;
+          flex-shrink: 0;
+        }
+      }
+    }
+  }
+
+  tbody {
+    tr {
+      border-bottom: 1px solid rgba(33, 63, 125, 0.04);
+      transition: background 0.12s ease;
+
+      // &:hover {
+      //   background: rgba(57, 205, 204, 0.02);
+      // }
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    tr.clickableRow {
+      cursor: pointer;
+
+      &:hover {
+        background: rgba(57, 205, 204, 0.04);
+
+        td {
+          color: $primary-dark;
+        }
+      }
+    }
+
+    td {
+      padding: 16px;
+      color: $text-body;
+      font-size: 14px;
+    }
+  }
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 16px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 400;
+
+  &--active {
+    background: $status-active-bg;
+    color: $status-active;
+  }
+  &--inactive {
+    background: $status-inactive-bg;
+    color: $status-inactive;
+  }
+  &--pending {
+    background: $status-pending-bg;
+    color: $status-pending;
+  }
+  &--blacklisted {
+    background: $status-blacklisted-bg;
+    color: $status-blacklisted;
+  }
+}
+
+.menuCell {
+  width: 40px;
+}
+
+.menuBtn {
+  background: none;
+  border: none;
+  color: $text-muted;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0.7;
+
+  &:hover {
+    background: rgba(33, 63, 125, 0.05);
+    opacity: 1;
+  }
+}
+
+// Dropdown menu
+.dropdownWrapper {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  background: $white;
+  border: 1px solid rgba(33, 63, 125, 0.08);
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  min-width: 180px;
+  z-index: 10;
+  overflow: hidden;
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: $text-body;
+    cursor: pointer;
+    transition: background 0.1s;
+
+    &:hover {
+      background: rgba(57, 205, 204, 0.04);
+    }
+
+    .icon {
+      font-size: 15px;
+      opacity: 0.7;
+    }
+  }
+}
+
+// Pagination
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 20px;
+  border-top: 1px solid rgba(33, 63, 125, 0.06);
+  font-family: $font-family-primary;
+
+  &__info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: $text-body;
+
+    .showing-text { font-weight: 400; }
+
+    .page-select {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(33, 63, 125, 0.08);
+      border-radius: 4px;
+      padding: 4px 10px;
+      font-size: 14px;
+      font-weight: 500;
+      color: $primary-dark;
+      cursor: pointer;
+
+      select {
+        background: none;
+        border: none;
+        font-size: 14px;
+        font-weight: 500;
+        color: $primary-dark;
+        cursor: pointer;
+        outline: none;
+        appearance: none;
+      }
+    }
+  }
+
+  &__controls {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &__btn {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: none;
+    border-radius: 4px;
+    font-size: 14px;
+    color: $text-body;
+    cursor: pointer;
+    transition: all 0.12s;
+
+    &:hover:not(:disabled) {
+      background: rgba(57, 205, 204, 0.08);
+      color: $primary-dark;
+    }
+
+    &--active {
+      background: $primary-dark;
+      color: $white;
+      font-weight: 500;
+
+      &:hover {
+        background: darken(#213F7D, 5%) !important;
+        color: $white !important;
+      }
+    }
+
+    &:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+  }
+
+  .ellipsis {
+    padding: 0 6px;
+    color: $text-muted;
+    font-size: 14px;
+  }
+}
+
+// ─── Mobile Responsive ─────────────────────────────────────────────────────────
+@media (max-width: $breakpoint-tablet) {
+  .tableWrapper {
+    overflow-x: auto;
+  }
+
+  .table {
+    font-size: 8px;
+    min-width: 600px;
+
+    thead {
+      tr {
+        border-bottom: 1px solid rgba(33, 63, 125, 0.06);
+      }
+
+      th {
+        padding: 6px 4px;
+        font-size: 8px;
+        text-align: center;
+
+        .th-content {
+          gap: 4px;
+          justify-content: center;
+
+          .filter-icon {
+            font-size: 8px;
+          }
+        }
+      }
+    }
+
+    tbody {
+      td {
+        padding: 12px 8px;
+        font-size: 8px;
+        text-align: center;
+      }
+    }
+  }
+
+  .menuCell {
+    width: 35px;
+  }
+
+  .pagination {
+    padding: 6px 6px;
+    // flex-direction: column;
+    gap: 6px;
+    align-items: flex-start;
+
+    &__info {
+      font-size: 6px;
+      gap: 6px;
+      width: 100%;
+
+      .page-select {
+        padding: 2px 6px;
+        font-size: 12px;
+
+        select {
+          font-size: 8px;
+        }
+      }
+    }
+
+    &__controls {
+      width: 100%;
+      justify-content: flex-start;
+      gap: 2px;
+    }
+
+    &__btn {
+      width: 12px;
+      height: 12px;
+      font-size: 8px;
+    }
+
+    .ellipsis {
+    padding: 0 4px;
+    font-size: 8px;
+  }
+  }
+
+  .status {
+  padding: 5px 8px;
+  border-radius: 60px;
+  font-size: 8px;
+  font-weight: 300;
+}
+
+.dropdown{
+&__item {
+    gap: 5px;
+    padding: 6px 8px;
+    font-size: 8px;
+
+
+    .icon {
+      font-size: 8px;
+    }
+}
+}
+.menuBtn{
+  padding: 2px 4px;
+  font-size: 10px;
+}
+}

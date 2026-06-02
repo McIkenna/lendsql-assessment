@@ -1,0 +1,199 @@
+@use "sass:color";
+@use '../css/variables' as *;
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: $header-height;
+  bottom: 0;
+  width: $sidebar-width;
+  background: $white;
+  box-shadow: 3px 0 20px rgba(0, 0, 0, 0.04);
+  overflow-y: auto;
+  z-index: 90;
+  font-family: $font-family-primary;
+
+  &::-webkit-scrollbar {
+    width: 4px;
+  }
+  &::-webkit-scrollbar-track { background: transparent; }
+  &::-webkit-scrollbar-thumb { background: rgba(33, 63, 125, 0.1); border-radius: 2px; }
+
+  &__switch-org {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 24px 30px 20px;
+    font-size: 16px;
+    font-weight: 400;
+    color: $text-primary;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(33, 63, 125, 0.06);
+
+    .icon {
+      font-size: 18px;
+      color: $text-muted;
+    }
+  }
+
+  &__dashboard {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 30px;
+    font-size: 14px;
+    color: $text-body;
+    cursor: pointer;
+    transition: all 0.15s ease;
+
+    &:hover {
+      color: $primary-dark;
+    }
+
+    .icon {
+      font-size: 18px;
+    }
+  }
+
+  &__section {
+    padding: 20px 0 8px;
+
+    &-title {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(84, 95, 125, 0.5);
+      padding: 0 30px 8px;
+    }
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 30px;
+    font-size: 14px;
+    color: $text-body;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    border-left: 3px solid transparent;
+    position: relative;
+
+    .icon {
+      font-size: 16px;
+      opacity: 0.7;
+    }
+
+    &:hover {
+      background: rgba(57, 205, 204, 0.04);
+      color: $text-primary;
+
+      .icon { opacity: 1; }
+    }
+
+    &--active {
+      background: rgba(57, 205, 204, 0.06);
+      color: $primary-dark;
+      font-weight: 500;
+      border-left-color: $primary;
+
+      .icon { opacity: 1; }
+    }
+  }
+  &__divider {
+    border: none;
+    border-top: 1px solid rgba(171, 171, 172, 0.3);
+    margin-top: 40px;
+  }
+  &__logout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: 400;
+    color: $text-primary;
+    padding-left: 30px;
+    padding-bottom: 50px;
+    cursor: pointer;
+
+    .icon {
+      font-size: 18px;
+      color: $text-muted;
+    }
+  }
+}
+
+// ─── Mobile Responsive ─────────────────────────────────────────────────────────
+@media (max-width: $breakpoint-tablet) {
+  .sidebar {
+    width: 80px;
+
+    &__switch-org {
+      justify-content: center;
+      align-items: center;
+      gap: 0;
+      font-size: 0;
+      border-bottom: 1px solid rgba(33, 63, 125, 0.06);
+
+      .icon {
+        font-size: 20px;
+      }
+    }
+
+    &__dashboard {
+      padding: 16px 0;
+      justify-content: center;
+      gap: 0;
+      font-size: 0;
+
+      .icon {
+        font-size: 20px;
+        align-items: center;
+      }
+    }
+
+    &__section {
+      padding: 12px 0 4px;
+
+      &-title {
+        display: none;
+      }
+    }
+
+    &__item {
+      padding: 12px 0;
+      justify-content: center;
+      gap: 0;
+      font-size: 0;
+      border-left: none;
+
+      .icon {
+        font-size: 18px;
+        opacity: 1;
+      }
+
+      &--active {
+        border-left: none;
+        background: rgba(57, 205, 204, 0.06);
+      }
+    }
+
+    &__divider {
+      margin-left: 10px;
+      margin-right: 10px;
+      margin-top: 20px;
+    }
+
+    &__logout {
+      padding-left: 0;
+      padding-bottom: 30px;
+      justify-content: center;
+      gap: 0;
+      font-size: 0;
+
+      .icon {
+        font-size: 20px;
+      }
+    }
+  }
+}

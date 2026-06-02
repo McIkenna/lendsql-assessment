@@ -1,0 +1,4663 @@
+[
+  {
+    "_id": "6a1e9816dceac88b28ceec67",
+    "index": 0,
+    "age": 20,
+    "gender": "female",
+    "username": "Terrell",
+    "dateJoined": "2014-10-06",
+    "organization": "SLAMBDA",
+    "email": "terrellchristian@slambda.com",
+    "phoneNumber": "(823) 445-2969",
+    "address": "918 Coyle Street, Sheatown, Idaho, 9916",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Hewitt Powell",
+    "BVN": 1953466177,
+    "tier": 5,
+    "accountBalance": 441436.6732,
+    "accountNumber": 6090820466,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "I.T",
+      "durationOfEmployment": 0,
+      "officeEmail": "hewittpowell@slambda.com",
+      "monthlyIncome": "3022.8149 - 9713.7867",
+      "loanRepayment": 55826.4267
+    },
+    "socials": {
+      "twitter": "@Adams_Obrien",
+      "facebook": "Blake Edwards",
+      "instagram": "#Etta-Schroeder"
+    },
+    "guarantors": [
+      {
+        "fullName": "Lawson Walls",
+        "phoneNumber": "(826) 534-2908",
+        "email": "lawsonwalls@slambda.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Morrison Holman",
+        "phoneNumber": "(901) 583-3339",
+        "email": "morrisonholman@slambda.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Sheena Porter",
+        "phoneNumber": "(925) 511-3000",
+        "email": "sheenaporter@slambda.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816cc1eb9bb64927e29",
+    "index": 1,
+    "age": 25,
+    "gender": "female",
+    "username": "Ola",
+    "dateJoined": "2014-08-10",
+    "organization": "MOTOVATE",
+    "email": "olaporter@motovate.com",
+    "phoneNumber": "(912) 460-3418",
+    "address": "987 Adler Place, Stollings, South Dakota, 9561",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Soto Marshall",
+    "BVN": 3676405755,
+    "tier": 1,
+    "accountBalance": 2802380.18,
+    "accountNumber": 3607871849,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Fintech",
+      "durationOfEmployment": 1,
+      "officeEmail": "sotomarshall@motovate.com",
+      "monthlyIncome": "2204.6237 - 14130.7743",
+      "loanRepayment": 80524.393
+    },
+    "socials": {
+      "twitter": "@Nadia_Mejia",
+      "facebook": "Ilene Cooper",
+      "instagram": "#Sharlene-Lindsey"
+    },
+    "guarantors": [
+      {
+        "fullName": "Luann Dunlap",
+        "phoneNumber": "(971) 589-2245",
+        "email": "luanndunlap@motovate.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Kaye Rhodes",
+        "phoneNumber": "(928) 520-2557",
+        "email": "kayerhodes@motovate.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Ashley Cain",
+        "phoneNumber": "(997) 561-3143",
+        "email": "ashleycain@motovate.com",
+        "relationship": "Mother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98164b56a7859c5e8f5c",
+    "index": 2,
+    "age": 39,
+    "gender": "female",
+    "username": "Gaines",
+    "dateJoined": "2025-05-02",
+    "organization": "SAVVY",
+    "email": "gainescain@savvy.com",
+    "phoneNumber": "(860) 428-3596",
+    "address": "432 Murdock Court, Yorklyn, Illinois, 5324",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Sadie Prince",
+    "BVN": 4420361906,
+    "tier": 3,
+    "accountBalance": 9670880.9057,
+    "accountNumber": 8163440729,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 2,
+      "officeEmail": "sadieprince@savvy.com",
+      "monthlyIncome": "2592.9518 - 9493.6877",
+      "loanRepayment": 2141.9355
+    },
+    "socials": {
+      "twitter": "@Duncan_Taylor",
+      "facebook": "Lolita Guzman",
+      "instagram": "#Patti-Clarke"
+    },
+    "guarantors": [
+      {
+        "fullName": "Stark Mcdaniel",
+        "phoneNumber": "(900) 424-3079",
+        "email": "starkmcdaniel@savvy.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Juarez Finch",
+        "phoneNumber": "(860) 455-2066",
+        "email": "juarezfinch@savvy.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Ursula Elliott",
+        "phoneNumber": "(990) 569-2355",
+        "email": "ursulaelliott@savvy.com",
+        "relationship": "Mother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816de19a8d3ed37a5a1",
+    "index": 3,
+    "age": 34,
+    "gender": "female",
+    "username": "Ware",
+    "dateJoined": "2022-03-15",
+    "organization": "ISOTERNIA",
+    "email": "wareelliott@isoternia.com",
+    "phoneNumber": "(945) 410-3783",
+    "address": "883 Meserole Avenue, Virgie, Massachusetts, 2184",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Spencer Jarvis",
+    "BVN": 279655832,
+    "tier": 2,
+    "accountBalance": 8313021.0828,
+    "accountNumber": 1662283849,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "Polytechnic",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 3,
+      "officeEmail": "spencerjarvis@isoternia.com",
+      "monthlyIncome": "2105.9626 - 14948.4662",
+      "loanRepayment": 2663.9946
+    },
+    "socials": {
+      "twitter": "@Jackie_Dale",
+      "facebook": "Edna Fletcher",
+      "instagram": "#Garner-Anthony"
+    },
+    "guarantors": [
+      {
+        "fullName": "Stefanie Schneider",
+        "phoneNumber": "(844) 434-3204",
+        "email": "stefanieschneider@isoternia.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Caitlin Mclaughlin",
+        "phoneNumber": "(976) 584-3524",
+        "email": "caitlinmclaughlin@isoternia.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "West Hoover",
+        "phoneNumber": "(921) 578-2357",
+        "email": "westhoover@isoternia.com",
+        "relationship": "Mother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816f808fbcd3fb435c6",
+    "index": 4,
+    "age": 21,
+    "gender": "male",
+    "username": "Brandy",
+    "dateJoined": "2014-07-12",
+    "organization": "VURBO",
+    "email": "brandyhoover@vurbo.com",
+    "phoneNumber": "(896) 413-3622",
+    "address": "725 Boulevard Court, Twilight, North Carolina, 4708",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Jennie Moses",
+    "BVN": 4307469957,
+    "tier": 2,
+    "accountBalance": 4552409.9898,
+    "accountNumber": 4969037407,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "Polytechnic",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 4,
+      "officeEmail": "jenniemoses@vurbo.com",
+      "monthlyIncome": "2864.3528 - 15963.4247",
+      "loanRepayment": 69199.7903
+    },
+    "socials": {
+      "twitter": "@Marci_Vincent",
+      "facebook": "Gilbert Clements",
+      "instagram": "#Deanne-Wynn"
+    },
+    "guarantors": [
+      {
+        "fullName": "Lowe Kelley",
+        "phoneNumber": "(855) 498-3633",
+        "email": "lowekelley@vurbo.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Meredith Bailey",
+        "phoneNumber": "(834) 586-2965",
+        "email": "meredithbailey@vurbo.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Villarreal Cabrera",
+        "phoneNumber": "(935) 477-2379",
+        "email": "villarrealcabrera@vurbo.com",
+        "relationship": "Uncle"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816ccd9dc89518a8134",
+    "index": 5,
+    "age": 28,
+    "gender": "male",
+    "username": "Dunlap",
+    "dateJoined": "2021-10-06",
+    "organization": "ZENSURE",
+    "email": "dunlapcabrera@zensure.com",
+    "phoneNumber": "(973) 509-3481",
+    "address": "160 Newel Street, Nadine, Minnesota, 5581",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Doris Henson",
+    "BVN": 6325878224,
+    "tier": 4,
+    "accountBalance": 8453705.7675,
+    "accountNumber": 8896689010,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Polytechnic",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Fintech",
+      "durationOfEmployment": 5,
+      "officeEmail": "dorishenson@zensure.com",
+      "monthlyIncome": "2655.0051 - 19137.4258",
+      "loanRepayment": 87228.6911
+    },
+    "socials": {
+      "twitter": "@Aguirre_Oneill",
+      "facebook": "Iva Clark",
+      "instagram": "#Odonnell-King"
+    },
+    "guarantors": [
+      {
+        "fullName": "Aisha Snider",
+        "phoneNumber": "(878) 447-3828",
+        "email": "aishasnider@zensure.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Sheila Horn",
+        "phoneNumber": "(977) 600-2094",
+        "email": "sheilahorn@zensure.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Laura May",
+        "phoneNumber": "(942) 567-3485",
+        "email": "lauramay@zensure.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981621ab05c8b44b7e95",
+    "index": 6,
+    "age": 25,
+    "gender": "female",
+    "username": "Ramirez",
+    "dateJoined": "2021-11-20",
+    "organization": "ACUSAGE",
+    "email": "ramirezmay@acusage.com",
+    "phoneNumber": "(859) 447-3437",
+    "address": "253 Fuller Place, Dola, Oklahoma, 1667",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Hull Morgan",
+    "BVN": 1934625877,
+    "tier": 4,
+    "accountBalance": 4221617.6545,
+    "accountNumber": 606951146,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 6,
+      "officeEmail": "hullmorgan@acusage.com",
+      "monthlyIncome": "1610.0357 - 16329.6211",
+      "loanRepayment": 39108.6226
+    },
+    "socials": {
+      "twitter": "@Clarissa_Wallace",
+      "facebook": "Walls Lowery",
+      "instagram": "#Janie-Santana"
+    },
+    "guarantors": [
+      {
+        "fullName": "Mcconnell Valentine",
+        "phoneNumber": "(946) 518-2540",
+        "email": "mcconnellvalentine@acusage.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Serrano Craft",
+        "phoneNumber": "(819) 429-3529",
+        "email": "serranocraft@acusage.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Gibbs Tran",
+        "phoneNumber": "(913) 545-3591",
+        "email": "gibbstran@acusage.com",
+        "relationship": "Cousin"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98161883839081897684",
+    "index": 7,
+    "age": 35,
+    "gender": "male",
+    "username": "Velazquez",
+    "dateJoined": "2025-02-14",
+    "organization": "PULZE",
+    "email": "velazqueztran@pulze.com",
+    "phoneNumber": "(943) 423-2112",
+    "address": "207 Newkirk Avenue, Cedarville, Maryland, 5862",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Flossie Hahn",
+    "BVN": 185280876,
+    "tier": 3,
+    "accountBalance": 6172654.7094,
+    "accountNumber": 5252591951,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "I.T",
+      "durationOfEmployment": 7,
+      "officeEmail": "flossiehahn@pulze.com",
+      "monthlyIncome": "3764.0991 - 11001.4563",
+      "loanRepayment": 8720.6514
+    },
+    "socials": {
+      "twitter": "@Fannie_Poole",
+      "facebook": "Jacobson Meyer",
+      "instagram": "#Kate-Burt"
+    },
+    "guarantors": [
+      {
+        "fullName": "Christa Jimenez",
+        "phoneNumber": "(974) 546-2534",
+        "email": "christajimenez@pulze.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Ophelia Mullins",
+        "phoneNumber": "(840) 550-3233",
+        "email": "opheliamullins@pulze.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Harrington Berg",
+        "phoneNumber": "(863) 423-2220",
+        "email": "harringtonberg@pulze.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816c8b912032b07ba37",
+    "index": 8,
+    "age": 25,
+    "gender": "male",
+    "username": "Morris",
+    "dateJoined": "2016-01-11",
+    "organization": "PUSHCART",
+    "email": "morrisberg@pushcart.com",
+    "phoneNumber": "(947) 477-2337",
+    "address": "388 Dahlgreen Place, Gibbsville, Kansas, 1907",
+    "status": "Pending",
+    "isActive": false,
+    "name": "Regina Austin",
+    "BVN": 2420111249,
+    "tier": 5,
+    "accountBalance": 648529.7026,
+    "accountNumber": 8360549521,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Polytechnic",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 8,
+      "officeEmail": "reginaaustin@pushcart.com",
+      "monthlyIncome": "1834.9743 - 15084.5458",
+      "loanRepayment": 66374.5047
+    },
+    "socials": {
+      "twitter": "@Yvette_Dawson",
+      "facebook": "Judith Pacheco",
+      "instagram": "#Mae-Avila"
+    },
+    "guarantors": [
+      {
+        "fullName": "Lorene Dunn",
+        "phoneNumber": "(963) 411-2059",
+        "email": "lorenedunn@pushcart.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Booker Pope",
+        "phoneNumber": "(999) 443-3247",
+        "email": "bookerpope@pushcart.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Lynda Warren",
+        "phoneNumber": "(925) 572-3343",
+        "email": "lyndawarren@pushcart.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816f49d9fcf7195f27e",
+    "index": 9,
+    "age": 23,
+    "gender": "female",
+    "username": "Irene",
+    "dateJoined": "2023-08-17",
+    "organization": "GLASSTEP",
+    "email": "irenewarren@glasstep.com",
+    "phoneNumber": "(847) 439-2845",
+    "address": "249 Seacoast Terrace, Weeksville, New Jersey, 9404",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Dorthy Mullen",
+    "BVN": 6139587168,
+    "tier": 5,
+    "accountBalance": 494448.7369,
+    "accountNumber": 4764505326,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 9,
+      "officeEmail": "dorthymullen@glasstep.com",
+      "monthlyIncome": "1164.9337 - 10246.5353",
+      "loanRepayment": 88454.4454
+    },
+    "socials": {
+      "twitter": "@Leon_Cantu",
+      "facebook": "Molly Mcintyre",
+      "instagram": "#Mclaughlin-Delacruz"
+    },
+    "guarantors": [
+      {
+        "fullName": "Cochran Watkins",
+        "phoneNumber": "(912) 431-3577",
+        "email": "cochranwatkins@glasstep.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Jannie Bender",
+        "phoneNumber": "(989) 479-3302",
+        "email": "janniebender@glasstep.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Diane Foster",
+        "phoneNumber": "(843) 590-2905",
+        "email": "dianefoster@glasstep.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98167b500a5e1957a5e6",
+    "index": 10,
+    "age": 38,
+    "gender": "female",
+    "username": "Alexandria",
+    "dateJoined": "2015-01-15",
+    "organization": "SENMAO",
+    "email": "alexandriafoster@senmao.com",
+    "phoneNumber": "(961) 550-2816",
+    "address": "297 Jodie Court, Waumandee, Rhode Island, 268",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Wilkins Stafford",
+    "BVN": 6815167361,
+    "tier": 1,
+    "accountBalance": 9102875.098,
+    "accountNumber": 8961156733,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 10,
+      "officeEmail": "wilkinsstafford@senmao.com",
+      "monthlyIncome": "1656.3442 - 11865.0533",
+      "loanRepayment": 60673.0081
+    },
+    "socials": {
+      "twitter": "@Patrica_Green",
+      "facebook": "Dyer Horne",
+      "instagram": "#Dodson-Cortez"
+    },
+    "guarantors": [
+      {
+        "fullName": "Elvia Diaz",
+        "phoneNumber": "(881) 458-3971",
+        "email": "elviadiaz@senmao.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Beth Williamson",
+        "phoneNumber": "(970) 468-3678",
+        "email": "bethwilliamson@senmao.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Wells Rose",
+        "phoneNumber": "(960) 442-2313",
+        "email": "wellsrose@senmao.com",
+        "relationship": "Mother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816b836ca8dbeebd27a",
+    "index": 11,
+    "age": 37,
+    "gender": "male",
+    "username": "Pope",
+    "dateJoined": "2022-10-31",
+    "organization": "NAXDIS",
+    "email": "poperose@naxdis.com",
+    "phoneNumber": "(981) 572-2252",
+    "address": "393 Nolans Lane, Sanborn, Northern Mariana Islands, 5617",
+    "status": "Active",
+    "isActive": false,
+    "name": "Clare Bishop",
+    "BVN": 8131693362,
+    "tier": 5,
+    "accountBalance": 4301883.2219,
+    "accountNumber": 371593999,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Fintech",
+      "durationOfEmployment": 11,
+      "officeEmail": "clarebishop@naxdis.com",
+      "monthlyIncome": "2410.6338 - 11351.0802",
+      "loanRepayment": 4110.429
+    },
+    "socials": {
+      "twitter": "@Cook_Daugherty",
+      "facebook": "Fuentes Sutton",
+      "instagram": "#Zamora-Flores"
+    },
+    "guarantors": [
+      {
+        "fullName": "Jeannie Farley",
+        "phoneNumber": "(982) 497-2813",
+        "email": "jeanniefarley@naxdis.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Wallace Jones",
+        "phoneNumber": "(951) 519-2588",
+        "email": "wallacejones@naxdis.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Julianne Reid",
+        "phoneNumber": "(940) 403-3325",
+        "email": "juliannereid@naxdis.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816080911a2c0277d74",
+    "index": 12,
+    "age": 37,
+    "gender": "female",
+    "username": "Mckenzie",
+    "dateJoined": "2024-07-21",
+    "organization": "FURNAFIX",
+    "email": "mckenziereid@furnafix.com",
+    "phoneNumber": "(875) 582-2076",
+    "address": "816 Gunnison Court, Somerset, Tennessee, 8021",
+    "status": "Pending",
+    "isActive": false,
+    "name": "Gretchen Holden",
+    "BVN": 9839640562,
+    "tier": 4,
+    "accountBalance": 7490959.256,
+    "accountNumber": 8618845505,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 12,
+      "officeEmail": "gretchenholden@furnafix.com",
+      "monthlyIncome": "1565.2863 - 11662.0349",
+      "loanRepayment": 89788.9108
+    },
+    "socials": {
+      "twitter": "@Figueroa_Golden",
+      "facebook": "Weber Briggs",
+      "instagram": "#Riggs-Riddle"
+    },
+    "guarantors": [
+      {
+        "fullName": "Nancy Peck",
+        "phoneNumber": "(920) 482-3602",
+        "email": "nancypeck@furnafix.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Smith Frederick",
+        "phoneNumber": "(893) 570-2298",
+        "email": "smithfrederick@furnafix.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Compton Maddox",
+        "phoneNumber": "(995) 433-2044",
+        "email": "comptonmaddox@furnafix.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816a1ccfead9a0d3bee",
+    "index": 13,
+    "age": 22,
+    "gender": "male",
+    "username": "Berg",
+    "dateJoined": "2022-04-08",
+    "organization": "ACRODANCE",
+    "email": "bergmaddox@acrodance.com",
+    "phoneNumber": "(967) 447-2721",
+    "address": "554 Menahan Street, Kiskimere, Iowa, 8636",
+    "status": "Blacklisted",
+    "isActive": false,
+    "name": "Anna Wyatt",
+    "BVN": 2585934133,
+    "tier": 4,
+    "accountBalance": 6010579.4548,
+    "accountNumber": 9541521079,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 13,
+      "officeEmail": "annawyatt@acrodance.com",
+      "monthlyIncome": "963.469 - 14798.5972",
+      "loanRepayment": 50246.7121
+    },
+    "socials": {
+      "twitter": "@Hester_Goodman",
+      "facebook": "Shaw Martin",
+      "instagram": "#Merritt-Sweeney"
+    },
+    "guarantors": [
+      {
+        "fullName": "Kane Ball",
+        "phoneNumber": "(997) 530-3901",
+        "email": "kaneball@acrodance.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Aline Burgess",
+        "phoneNumber": "(954) 418-2103",
+        "email": "alineburgess@acrodance.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Gamble Cote",
+        "phoneNumber": "(848) 596-3731",
+        "email": "gamblecote@acrodance.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816565111a8c8efba85",
+    "index": 14,
+    "age": 22,
+    "gender": "male",
+    "username": "Aileen",
+    "dateJoined": "2018-11-15",
+    "organization": "PORTICA",
+    "email": "aileencote@portica.com",
+    "phoneNumber": "(859) 592-2384",
+    "address": "784 Voorhies Avenue, Mansfield, California, 9130",
+    "status": "Active",
+    "isActive": false,
+    "name": "Josefa Ramsey",
+    "BVN": 1173312096,
+    "tier": 1,
+    "accountBalance": 893148.7812,
+    "accountNumber": 8518232266,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 14,
+      "officeEmail": "josefaramsey@portica.com",
+      "monthlyIncome": "3610.0328 - 12587.9019",
+      "loanRepayment": 32982.4539
+    },
+    "socials": {
+      "twitter": "@Bridget_Fitzpatrick",
+      "facebook": "Clark Cannon",
+      "instagram": "#Jacklyn-Stevens"
+    },
+    "guarantors": [
+      {
+        "fullName": "Therese Mendez",
+        "phoneNumber": "(811) 413-2651",
+        "email": "theresemendez@portica.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Trujillo Nash",
+        "phoneNumber": "(900) 575-3644",
+        "email": "trujillonash@portica.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Bobbie Brown",
+        "phoneNumber": "(967) 475-3313",
+        "email": "bobbiebrown@portica.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816b95ff12f3ab29e39",
+    "index": 15,
+    "age": 31,
+    "gender": "female",
+    "username": "William",
+    "dateJoined": "2018-09-29",
+    "organization": "ZENSOR",
+    "email": "williambrown@zensor.com",
+    "phoneNumber": "(882) 545-2440",
+    "address": "180 Beacon Court, Itmann, West Virginia, 1409",
+    "status": "Pending",
+    "isActive": false,
+    "name": "Jamie Murray",
+    "BVN": 7213078743,
+    "tier": 2,
+    "accountBalance": 2621039.9104,
+    "accountNumber": 7780180245,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 15,
+      "officeEmail": "jamiemurray@zensor.com",
+      "monthlyIncome": "1520.4205 - 10911.7777",
+      "loanRepayment": 9401.2994
+    },
+    "socials": {
+      "twitter": "@Rosalie_Mcfadden",
+      "facebook": "Bethany Hammond",
+      "instagram": "#Gilmore-Puckett"
+    },
+    "guarantors": [
+      {
+        "fullName": "Darla Alford",
+        "phoneNumber": "(965) 453-2844",
+        "email": "darlaalford@zensor.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Tanisha Vance",
+        "phoneNumber": "(831) 429-3968",
+        "email": "tanishavance@zensor.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Underwood Malone",
+        "phoneNumber": "(886) 578-3035",
+        "email": "underwoodmalone@zensor.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981670966ab2e5c4a4cc",
+    "index": 16,
+    "age": 28,
+    "gender": "male",
+    "username": "Jodi",
+    "dateJoined": "2024-07-24",
+    "organization": "SCENTY",
+    "email": "jodimalone@scenty.com",
+    "phoneNumber": "(978) 529-2077",
+    "address": "655 Glen Street, Chase, Washington, 8380",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Jessie Buckner",
+    "BVN": 1217992121,
+    "tier": 4,
+    "accountBalance": 105042.9493,
+    "accountNumber": 8724506401,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 16,
+      "officeEmail": "jessiebuckner@scenty.com",
+      "monthlyIncome": "736.1905 - 11167.4102",
+      "loanRepayment": 12937.1741
+    },
+    "socials": {
+      "twitter": "@Sasha_Walton",
+      "facebook": "Gross Arnold",
+      "instagram": "#Eliza-Hobbs"
+    },
+    "guarantors": [
+      {
+        "fullName": "Pauline Morrow",
+        "phoneNumber": "(867) 518-3058",
+        "email": "paulinemorrow@scenty.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Valenzuela Calderon",
+        "phoneNumber": "(937) 546-2266",
+        "email": "valenzuelacalderon@scenty.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Margie Rollins",
+        "phoneNumber": "(877) 564-2069",
+        "email": "margierollins@scenty.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816017bee1f747a3a4d",
+    "index": 17,
+    "age": 27,
+    "gender": "female",
+    "username": "Kent",
+    "dateJoined": "2021-08-25",
+    "organization": "COLUMELLA",
+    "email": "kentrollins@columella.com",
+    "phoneNumber": "(829) 487-2282",
+    "address": "572 Schenectady Avenue, Moscow, Puerto Rico, 7773",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Castro Steele",
+    "BVN": 4394758908,
+    "tier": 3,
+    "accountBalance": 7451301.5152,
+    "accountNumber": 4276308161,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 17,
+      "officeEmail": "castrosteele@columella.com",
+      "monthlyIncome": "904.1245 - 7565.574",
+      "loanRepayment": 94242.8766
+    },
+    "socials": {
+      "twitter": "@Hendricks_Bright",
+      "facebook": "Roy Watts",
+      "instagram": "#Salazar-Fuentes"
+    },
+    "guarantors": [
+      {
+        "fullName": "Carter Miranda",
+        "phoneNumber": "(810) 424-3274",
+        "email": "cartermiranda@columella.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Fields Stephenson",
+        "phoneNumber": "(865) 483-2426",
+        "email": "fieldsstephenson@columella.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Teresa Townsend",
+        "phoneNumber": "(851) 479-2012",
+        "email": "teresatownsend@columella.com",
+        "relationship": "Uncle"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98164cfed5307371b601",
+    "index": 18,
+    "age": 33,
+    "gender": "female",
+    "username": "Kim",
+    "dateJoined": "2016-01-02",
+    "organization": "DECRATEX",
+    "email": "kimtownsend@decratex.com",
+    "phoneNumber": "(854) 432-2488",
+    "address": "592 Catherine Street, Oretta, New York, 6424",
+    "status": "Active",
+    "isActive": false,
+    "name": "Madeleine Kidd",
+    "BVN": 4940748187,
+    "tier": 2,
+    "accountBalance": 7579664.2401,
+    "accountNumber": 7024467274,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 18,
+      "officeEmail": "madeleinekidd@decratex.com",
+      "monthlyIncome": "2709.6991 - 17832.8434",
+      "loanRepayment": 14494.9056
+    },
+    "socials": {
+      "twitter": "@Cherry_Dorsey",
+      "facebook": "Bradford Sawyer",
+      "instagram": "#Contreras-Chen"
+    },
+    "guarantors": [
+      {
+        "fullName": "Marquez Donovan",
+        "phoneNumber": "(885) 426-3043",
+        "email": "marquezdonovan@decratex.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Meagan Fowler",
+        "phoneNumber": "(945) 472-3708",
+        "email": "meaganfowler@decratex.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Tamera Winters",
+        "phoneNumber": "(912) 544-3483",
+        "email": "tamerawinters@decratex.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816ca7e97cd10a8776c",
+    "index": 19,
+    "age": 31,
+    "gender": "female",
+    "username": "Wooten",
+    "dateJoined": "2021-12-29",
+    "organization": "SOLGAN",
+    "email": "wootenwinters@solgan.com",
+    "phoneNumber": "(820) 588-3353",
+    "address": "472 Monroe Place, Starks, Nevada, 5476",
+    "status": "Active",
+    "isActive": true,
+    "name": "Katheryn Fulton",
+    "BVN": 3143189217,
+    "tier": 3,
+    "accountBalance": 2577968.9776,
+    "accountNumber": 2061860191,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 19,
+      "officeEmail": "katherynfulton@solgan.com",
+      "monthlyIncome": "3175.206 - 4053.827",
+      "loanRepayment": 17167.9669
+    },
+    "socials": {
+      "twitter": "@Watts_Gallegos",
+      "facebook": "Kerri Jordan",
+      "instagram": "#Rosario-Olson"
+    },
+    "guarantors": [
+      {
+        "fullName": "Sawyer Castillo",
+        "phoneNumber": "(824) 456-2620",
+        "email": "sawyercastillo@solgan.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Mccarty Strong",
+        "phoneNumber": "(969) 410-3161",
+        "email": "mccartystrong@solgan.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Watkins Cline",
+        "phoneNumber": "(874) 491-3753",
+        "email": "watkinscline@solgan.com",
+        "relationship": "Father"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981622ce27292cc6a5a0",
+    "index": 20,
+    "age": 36,
+    "gender": "male",
+    "username": "Chase",
+    "dateJoined": "2016-11-22",
+    "organization": "DAYCORE",
+    "email": "chasecline@daycore.com",
+    "phoneNumber": "(813) 487-3674",
+    "address": "430 Devoe Street, Alderpoint, Wyoming, 1672",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Mcintosh Hinton",
+    "BVN": 9248656382,
+    "tier": 2,
+    "accountBalance": 4787629.7248,
+    "accountNumber": 9391743173,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 20,
+      "officeEmail": "mcintoshhinton@daycore.com",
+      "monthlyIncome": "2581.3578 - 19432.3571",
+      "loanRepayment": 93726.2942
+    },
+    "socials": {
+      "twitter": "@Bishop_Simon",
+      "facebook": "Herman Woodard",
+      "instagram": "#Bean-Gutierrez"
+    },
+    "guarantors": [
+      {
+        "fullName": "Myers Lancaster",
+        "phoneNumber": "(906) 456-3329",
+        "email": "myerslancaster@daycore.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Jordan Herring",
+        "phoneNumber": "(903) 536-2004",
+        "email": "jordanherring@daycore.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Margret Bryan",
+        "phoneNumber": "(964) 401-3324",
+        "email": "margretbryan@daycore.com",
+        "relationship": "Father"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816b92a16b53f20b68a",
+    "index": 21,
+    "age": 31,
+    "gender": "female",
+    "username": "Lana",
+    "dateJoined": "2016-12-15",
+    "organization": "LOTRON",
+    "email": "lanabryan@lotron.com",
+    "phoneNumber": "(908) 405-3424",
+    "address": "847 Pacific Street, Ola, Mississippi, 2132",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Opal Colon",
+    "BVN": 9699033226,
+    "tier": 5,
+    "accountBalance": 7824664.2121,
+    "accountNumber": 9963142716,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "I.T",
+      "durationOfEmployment": 21,
+      "officeEmail": "opalcolon@lotron.com",
+      "monthlyIncome": "3056.5018 - 12352.2827",
+      "loanRepayment": 6478.2702
+    },
+    "socials": {
+      "twitter": "@Morin_Rocha",
+      "facebook": "Cline Wolfe",
+      "instagram": "#Melinda-Houston"
+    },
+    "guarantors": [
+      {
+        "fullName": "Rosemary Maldonado",
+        "phoneNumber": "(874) 418-2231",
+        "email": "rosemarymaldonado@lotron.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Jeanine Norman",
+        "phoneNumber": "(912) 409-3867",
+        "email": "jeaninenorman@lotron.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Sims Johns",
+        "phoneNumber": "(845) 505-2406",
+        "email": "simsjohns@lotron.com",
+        "relationship": "Uncle"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981678086bc490272521",
+    "index": 22,
+    "age": 23,
+    "gender": "male",
+    "username": "Gallegos",
+    "dateJoined": "2025-08-27",
+    "organization": "GRONK",
+    "email": "gallegosjohns@gronk.com",
+    "phoneNumber": "(924) 406-3620",
+    "address": "314 Colonial Court, Hollins, Louisiana, 3482",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Mai Berry",
+    "BVN": 6314351691,
+    "tier": 2,
+    "accountBalance": 8231359.6453,
+    "accountNumber": 7897941275,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 22,
+      "officeEmail": "maiberry@gronk.com",
+      "monthlyIncome": "1000.7859 - 4185.3206",
+      "loanRepayment": 60103.5155
+    },
+    "socials": {
+      "twitter": "@Kelly_Thompson",
+      "facebook": "Elise Bush",
+      "instagram": "#Clay-Ferrell"
+    },
+    "guarantors": [
+      {
+        "fullName": "Josephine Dotson",
+        "phoneNumber": "(854) 512-2991",
+        "email": "josephinedotson@gronk.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Jennifer Everett",
+        "phoneNumber": "(907) 545-3564",
+        "email": "jennifereverett@gronk.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Sosa English",
+        "phoneNumber": "(892) 420-2792",
+        "email": "sosaenglish@gronk.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981632e950af07b8fcce",
+    "index": 23,
+    "age": 35,
+    "gender": "male",
+    "username": "Palmer",
+    "dateJoined": "2018-08-27",
+    "organization": "VINCH",
+    "email": "palmerenglish@vinch.com",
+    "phoneNumber": "(929) 581-2269",
+    "address": "830 Anna Court, Blandburg, Kentucky, 4169",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Orr Beasley",
+    "BVN": 4524808416,
+    "tier": 2,
+    "accountBalance": 7349987.7917,
+    "accountNumber": 4940753496,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 23,
+      "officeEmail": "orrbeasley@vinch.com",
+      "monthlyIncome": "3322.4463 - 6995.1649",
+      "loanRepayment": 89214.1734
+    },
+    "socials": {
+      "twitter": "@Ginger_Madden",
+      "facebook": "Paul Reeves",
+      "instagram": "#Katrina-Rivers"
+    },
+    "guarantors": [
+      {
+        "fullName": "Castaneda Zimmerman",
+        "phoneNumber": "(901) 580-2785",
+        "email": "castanedazimmerman@vinch.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Byers Wilkinson",
+        "phoneNumber": "(909) 552-3743",
+        "email": "byerswilkinson@vinch.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Greer White",
+        "phoneNumber": "(802) 453-2093",
+        "email": "greerwhite@vinch.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98164b1aec70328ecec1",
+    "index": 24,
+    "age": 21,
+    "gender": "male",
+    "username": "Candy",
+    "dateJoined": "2022-05-27",
+    "organization": "PROSELY",
+    "email": "candywhite@prosely.com",
+    "phoneNumber": "(893) 445-2124",
+    "address": "656 Veranda Place, Stockwell, Connecticut, 9864",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Jefferson Johnson",
+    "BVN": 1252129219,
+    "tier": 1,
+    "accountBalance": 3813502.2126,
+    "accountNumber": 4153816649,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 24,
+      "officeEmail": "jeffersonjohnson@prosely.com",
+      "monthlyIncome": "2883.5518 - 5538.379",
+      "loanRepayment": 60795.8161
+    },
+    "socials": {
+      "twitter": "@Strong_Lucas",
+      "facebook": "Chaney Oneil",
+      "instagram": "#Lynette-Bowen"
+    },
+    "guarantors": [
+      {
+        "fullName": "Alfreda Merritt",
+        "phoneNumber": "(912) 534-3858",
+        "email": "alfredamerritt@prosely.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Townsend Pugh",
+        "phoneNumber": "(811) 424-2361",
+        "email": "townsendpugh@prosely.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Yolanda Patrick",
+        "phoneNumber": "(937) 403-2493",
+        "email": "yolandapatrick@prosely.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816add4e3af97a51aa0",
+    "index": 25,
+    "age": 37,
+    "gender": "female",
+    "username": "Pitts",
+    "dateJoined": "2020-03-23",
+    "organization": "ZAPPIX",
+    "email": "pittspatrick@zappix.com",
+    "phoneNumber": "(981) 565-3083",
+    "address": "319 School Lane, Freeburn, Indiana, 1031",
+    "status": "Active",
+    "isActive": true,
+    "name": "Peters Mays",
+    "BVN": 3081711877,
+    "tier": 1,
+    "accountBalance": 2065890.1469,
+    "accountNumber": 6299592909,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 25,
+      "officeEmail": "petersmays@zappix.com",
+      "monthlyIncome": "3240.6395 - 13395.4958",
+      "loanRepayment": 32031.2716
+    },
+    "socials": {
+      "twitter": "@Melody_Webster",
+      "facebook": "Beulah Ryan",
+      "instagram": "#Osborne-Summers"
+    },
+    "guarantors": [
+      {
+        "fullName": "Sylvia Stone",
+        "phoneNumber": "(980) 428-2307",
+        "email": "sylviastone@zappix.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Shawn Keith",
+        "phoneNumber": "(882) 489-2083",
+        "email": "shawnkeith@zappix.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Reyes Thomas",
+        "phoneNumber": "(902) 468-3832",
+        "email": "reyesthomas@zappix.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981614453e6b34c190d2",
+    "index": 26,
+    "age": 21,
+    "gender": "male",
+    "username": "Mack",
+    "dateJoined": "2015-05-02",
+    "organization": "ULTRASURE",
+    "email": "mackthomas@ultrasure.com",
+    "phoneNumber": "(944) 515-2202",
+    "address": "376 Court Street, Nipinnawasee, Michigan, 9009",
+    "status": "Active",
+    "isActive": true,
+    "name": "Matthews Armstrong",
+    "BVN": 3203457509,
+    "tier": 1,
+    "accountBalance": 6209770.3137,
+    "accountNumber": 9148219315,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Fintech",
+      "durationOfEmployment": 26,
+      "officeEmail": "matthewsarmstrong@ultrasure.com",
+      "monthlyIncome": "144.0293 - 13897.9886",
+      "loanRepayment": 10808.9908
+    },
+    "socials": {
+      "twitter": "@Rosemarie_Joseph",
+      "facebook": "Dianna Barker",
+      "instagram": "#Lara-Rosario"
+    },
+    "guarantors": [
+      {
+        "fullName": "Christina Frazier",
+        "phoneNumber": "(902) 484-3460",
+        "email": "christinafrazier@ultrasure.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Marylou Hanson",
+        "phoneNumber": "(893) 599-2947",
+        "email": "marylouhanson@ultrasure.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Todd Long",
+        "phoneNumber": "(895) 460-2890",
+        "email": "toddlong@ultrasure.com",
+        "relationship": "Cousin"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816090a3b0a76b91bb7",
+    "index": 27,
+    "age": 27,
+    "gender": "male",
+    "username": "Harmon",
+    "dateJoined": "2015-12-22",
+    "organization": "AVIT",
+    "email": "harmonlong@avit.com",
+    "phoneNumber": "(942) 523-4000",
+    "address": "675 Townsend Street, Bendon, Alaska, 7272",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Potts Richmond",
+    "BVN": 1230210274,
+    "tier": 1,
+    "accountBalance": 790391.5689,
+    "accountNumber": 8607333291,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "Polytechnic",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 27,
+      "officeEmail": "pottsrichmond@avit.com",
+      "monthlyIncome": "2374.7951 - 15076.3991",
+      "loanRepayment": 34580.9397
+    },
+    "socials": {
+      "twitter": "@Bennett_Barnes",
+      "facebook": "Minerva Rodriquez",
+      "instagram": "#Rogers-Sexton"
+    },
+    "guarantors": [
+      {
+        "fullName": "Miles Ayers",
+        "phoneNumber": "(890) 542-3383",
+        "email": "milesayers@avit.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Lessie Finley",
+        "phoneNumber": "(976) 550-2526",
+        "email": "lessiefinley@avit.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Shanna Turner",
+        "phoneNumber": "(882) 593-2775",
+        "email": "shannaturner@avit.com",
+        "relationship": "Father"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816ab2731f82d35f755",
+    "index": 28,
+    "age": 39,
+    "gender": "female",
+    "username": "Velma",
+    "dateJoined": "2014-01-14",
+    "organization": "KOZGENE",
+    "email": "velmaturner@kozgene.com",
+    "phoneNumber": "(983) 424-2150",
+    "address": "680 Crystal Street, Rutherford, Federated States Of Micronesia, 3322",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Neva Palmer",
+    "BVN": 7600631548,
+    "tier": 5,
+    "accountBalance": 3998186.5912,
+    "accountNumber": 3991137554,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 28,
+      "officeEmail": "nevapalmer@kozgene.com",
+      "monthlyIncome": "3217.5899 - 8639.3338",
+      "loanRepayment": 4677.8058
+    },
+    "socials": {
+      "twitter": "@Welch_Mayo",
+      "facebook": "Roberts Booth",
+      "instagram": "#Mcdonald-Harper"
+    },
+    "guarantors": [
+      {
+        "fullName": "Bertie Harris",
+        "phoneNumber": "(875) 550-2203",
+        "email": "bertieharris@kozgene.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Linda Hansen",
+        "phoneNumber": "(968) 460-3029",
+        "email": "lindahansen@kozgene.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Maureen Underwood",
+        "phoneNumber": "(865) 470-2737",
+        "email": "maureenunderwood@kozgene.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981643ad0b0ec0694e1f",
+    "index": 29,
+    "age": 39,
+    "gender": "female",
+    "username": "Valeria",
+    "dateJoined": "2026-04-08",
+    "organization": "NETPLAX",
+    "email": "valeriaunderwood@netplax.com",
+    "phoneNumber": "(999) 584-2048",
+    "address": "801 Portal Street, Thynedale, Utah, 3787",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Pamela Cooke",
+    "BVN": 6618654725,
+    "tier": 5,
+    "accountBalance": 9973956.1941,
+    "accountNumber": 4349176196,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 29,
+      "officeEmail": "pamelacooke@netplax.com",
+      "monthlyIncome": "3469.4469 - 18982.343",
+      "loanRepayment": 89185.1575
+    },
+    "socials": {
+      "twitter": "@Mclean_Shaffer",
+      "facebook": "Kari Hendrix",
+      "instagram": "#Travis-Scott"
+    },
+    "guarantors": [
+      {
+        "fullName": "Rose Hudson",
+        "phoneNumber": "(866) 440-3029",
+        "email": "rosehudson@netplax.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Avila Greene",
+        "phoneNumber": "(968) 468-3921",
+        "email": "avilagreene@netplax.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Eugenia Reilly",
+        "phoneNumber": "(908) 464-2832",
+        "email": "eugeniareilly@netplax.com",
+        "relationship": "Father"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816a36ec458ebcf79a4",
+    "index": 30,
+    "age": 25,
+    "gender": "female",
+    "username": "Annette",
+    "dateJoined": "2015-03-20",
+    "organization": "EURON",
+    "email": "annettereilly@euron.com",
+    "phoneNumber": "(874) 519-2729",
+    "address": "847 Beverley Road, Gouglersville, Alabama, 7924",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Belinda Schultz",
+    "BVN": 8433237094,
+    "tier": 1,
+    "accountBalance": 3255764.9295,
+    "accountNumber": 721329420,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "Polytechnic",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Fintech",
+      "durationOfEmployment": 30,
+      "officeEmail": "belindaschultz@euron.com",
+      "monthlyIncome": "3552.1109 - 11557.6622",
+      "loanRepayment": 19511.0085
+    },
+    "socials": {
+      "twitter": "@Louella_Lowe",
+      "facebook": "Guy George",
+      "instagram": "#Garrett-Ware"
+    },
+    "guarantors": [
+      {
+        "fullName": "Michael Bell",
+        "phoneNumber": "(983) 594-2839",
+        "email": "michaelbell@euron.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Lindsey Powers",
+        "phoneNumber": "(916) 418-2726",
+        "email": "lindseypowers@euron.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Bradshaw Sanford",
+        "phoneNumber": "(866) 562-2564",
+        "email": "bradshawsanford@euron.com",
+        "relationship": "Uncle"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816ec1626ae5b1cb181",
+    "index": 31,
+    "age": 33,
+    "gender": "male",
+    "username": "Willa",
+    "dateJoined": "2025-10-24",
+    "organization": "BUGSALL",
+    "email": "willasanford@bugsall.com",
+    "phoneNumber": "(835) 440-2423",
+    "address": "241 Java Street, Ripley, Arkansas, 2918",
+    "status": "Active",
+    "isActive": false,
+    "name": "Sherri Irwin",
+    "BVN": 9061802185,
+    "tier": 3,
+    "accountBalance": 5655643.3344,
+    "accountNumber": 8871946490,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "Polytechnic",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 31,
+      "officeEmail": "sherriirwin@bugsall.com",
+      "monthlyIncome": "3011.4038 - 9721.0045",
+      "loanRepayment": 58787.5323
+    },
+    "socials": {
+      "twitter": "@Lambert_Jensen",
+      "facebook": "Coleman Hill",
+      "instagram": "#Lourdes-Knowles"
+    },
+    "guarantors": [
+      {
+        "fullName": "Lois Whitaker",
+        "phoneNumber": "(820) 536-3609",
+        "email": "loiswhitaker@bugsall.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Burke Blake",
+        "phoneNumber": "(821) 455-2581",
+        "email": "burkeblake@bugsall.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Elaine Figueroa",
+        "phoneNumber": "(994) 566-2581",
+        "email": "elainefigueroa@bugsall.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816ddf1dbc84f64ff68",
+    "index": 32,
+    "age": 38,
+    "gender": "female",
+    "username": "Berta",
+    "dateJoined": "2025-07-11",
+    "organization": "FLUM",
+    "email": "bertafigueroa@flum.com",
+    "phoneNumber": "(979) 540-2152",
+    "address": "478 Crescent Street, Cannondale, Colorado, 872",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Holly Leblanc",
+    "BVN": 538847958,
+    "tier": 1,
+    "accountBalance": 6647248.6099,
+    "accountNumber": 564872645,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 32,
+      "officeEmail": "hollyleblanc@flum.com",
+      "monthlyIncome": "2114.7263 - 18457.3327",
+      "loanRepayment": 91157.5196
+    },
+    "socials": {
+      "twitter": "@Dianne_Lyons",
+      "facebook": "Cleveland Noel",
+      "instagram": "#Conrad-Valenzuela"
+    },
+    "guarantors": [
+      {
+        "fullName": "Kelli French",
+        "phoneNumber": "(809) 424-2115",
+        "email": "kellifrench@flum.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Corina Parks",
+        "phoneNumber": "(974) 492-2491",
+        "email": "corinaparks@flum.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Bond Stevenson",
+        "phoneNumber": "(922) 456-2368",
+        "email": "bondstevenson@flum.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98165bb828452e06425a",
+    "index": 33,
+    "age": 40,
+    "gender": "male",
+    "username": "Fran",
+    "dateJoined": "2020-01-09",
+    "organization": "ZILLACTIC",
+    "email": "franstevenson@zillactic.com",
+    "phoneNumber": "(928) 531-2832",
+    "address": "426 Grand Avenue, Tedrow, Arizona, 4601",
+    "status": "Pending",
+    "isActive": false,
+    "name": "Lee Richard",
+    "BVN": 7410941631,
+    "tier": 3,
+    "accountBalance": 8439042.5486,
+    "accountNumber": 8345963745,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 33,
+      "officeEmail": "leerichard@zillactic.com",
+      "monthlyIncome": "1071.7413 - 15832.222",
+      "loanRepayment": 94039.9042
+    },
+    "socials": {
+      "twitter": "@Forbes_Franklin",
+      "facebook": "Haley Carey",
+      "instagram": "#Hillary-Oconnor"
+    },
+    "guarantors": [
+      {
+        "fullName": "Sally Massey",
+        "phoneNumber": "(996) 405-2683",
+        "email": "sallymassey@zillactic.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Ayers Weaver",
+        "phoneNumber": "(868) 526-2782",
+        "email": "ayersweaver@zillactic.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Parks Alston",
+        "phoneNumber": "(855) 508-2556",
+        "email": "parksalston@zillactic.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98162ec6547f45fc7c85",
+    "index": 34,
+    "age": 23,
+    "gender": "male",
+    "username": "English",
+    "dateJoined": "2016-11-26",
+    "organization": "TECHTRIX",
+    "email": "englishalston@techtrix.com",
+    "phoneNumber": "(870) 600-2296",
+    "address": "932 Moffat Street, Brookfield, Vermont, 9011",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Harrison Vang",
+    "BVN": 6263193109,
+    "tier": 3,
+    "accountBalance": 6577766.3831,
+    "accountNumber": 7019819808,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Fintech",
+      "durationOfEmployment": 34,
+      "officeEmail": "harrisonvang@techtrix.com",
+      "monthlyIncome": "3154.4011 - 13425.088",
+      "loanRepayment": 66820.6745
+    },
+    "socials": {
+      "twitter": "@Francisca_Garner",
+      "facebook": "George Burris",
+      "instagram": "#Terry-Emerson"
+    },
+    "guarantors": [
+      {
+        "fullName": "Lopez Ewing",
+        "phoneNumber": "(828) 540-3057",
+        "email": "lopezewing@techtrix.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Briggs Potter",
+        "phoneNumber": "(886) 580-3027",
+        "email": "briggspotter@techtrix.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Adriana Matthews",
+        "phoneNumber": "(938) 523-3237",
+        "email": "adrianamatthews@techtrix.com",
+        "relationship": "Father"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816d1f98c3559d9682b",
+    "index": 35,
+    "age": 30,
+    "gender": "female",
+    "username": "Bridgette",
+    "dateJoined": "2014-08-19",
+    "organization": "ORBOID",
+    "email": "bridgettematthews@orboid.com",
+    "phoneNumber": "(816) 467-3703",
+    "address": "854 Himrod Street, Hessville, Georgia, 8182",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Yvonne Flynn",
+    "BVN": 782740831,
+    "tier": 1,
+    "accountBalance": 8639356.418,
+    "accountNumber": 5306064913,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Fintech",
+      "durationOfEmployment": 35,
+      "officeEmail": "yvonneflynn@orboid.com",
+      "monthlyIncome": "999.911 - 7954.8831",
+      "loanRepayment": 37198.6397
+    },
+    "socials": {
+      "twitter": "@Rich_Shelton",
+      "facebook": "Mcneil Evans",
+      "instagram": "#Walker-Hester"
+    },
+    "guarantors": [
+      {
+        "fullName": "Cheri Solomon",
+        "phoneNumber": "(898) 451-2479",
+        "email": "cherisolomon@orboid.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Sandra Good",
+        "phoneNumber": "(821) 456-3556",
+        "email": "sandragood@orboid.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Farrell Santos",
+        "phoneNumber": "(911) 530-3625",
+        "email": "farrellsantos@orboid.com",
+        "relationship": "Mother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816d463ae75de61e193",
+    "index": 36,
+    "age": 39,
+    "gender": "male",
+    "username": "Reed",
+    "dateJoined": "2014-09-24",
+    "organization": "FURNIGEER",
+    "email": "reedsantos@furnigeer.com",
+    "phoneNumber": "(859) 476-2492",
+    "address": "995 Dekoven Court, Kipp, New Mexico, 2744",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Audrey Delgado",
+    "BVN": 1399656726,
+    "tier": 1,
+    "accountBalance": 2853266.6237,
+    "accountNumber": 7160201627,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 36,
+      "officeEmail": "audreydelgado@furnigeer.com",
+      "monthlyIncome": "3032.601 - 5587.8716",
+      "loanRepayment": 46378.8109
+    },
+    "socials": {
+      "twitter": "@Long_Dalton",
+      "facebook": "Martinez Beach",
+      "instagram": "#Flores-Gibbs"
+    },
+    "guarantors": [
+      {
+        "fullName": "Olivia Moss",
+        "phoneNumber": "(962) 535-3640",
+        "email": "oliviamoss@furnigeer.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Williamson Gomez",
+        "phoneNumber": "(825) 421-2532",
+        "email": "williamsongomez@furnigeer.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Lindsay Rutledge",
+        "phoneNumber": "(821) 516-3321",
+        "email": "lindsayrutledge@furnigeer.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98167b15095880723273",
+    "index": 37,
+    "age": 29,
+    "gender": "male",
+    "username": "Coleen",
+    "dateJoined": "2021-11-04",
+    "organization": "SIGNITY",
+    "email": "coleenrutledge@signity.com",
+    "phoneNumber": "(888) 542-3477",
+    "address": "781 Apollo Street, Stagecoach, New Hampshire, 1001",
+    "status": "Pending",
+    "isActive": false,
+    "name": "Rosalinda Zamora",
+    "BVN": 5464707047,
+    "tier": 2,
+    "accountBalance": 3469513.9276,
+    "accountNumber": 5256224201,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 37,
+      "officeEmail": "rosalindazamora@signity.com",
+      "monthlyIncome": "1333.5459 - 7538.0318",
+      "loanRepayment": 69099.2774
+    },
+    "socials": {
+      "twitter": "@Phelps_Peterson",
+      "facebook": "Virginia Albert",
+      "instagram": "#Gayle-James"
+    },
+    "guarantors": [
+      {
+        "fullName": "Millie Barlow",
+        "phoneNumber": "(942) 577-2662",
+        "email": "milliebarlow@signity.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Ratliff Melton",
+        "phoneNumber": "(859) 428-3783",
+        "email": "ratliffmelton@signity.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Beard Hays",
+        "phoneNumber": "(823) 406-2078",
+        "email": "beardhays@signity.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98168b23d74ca2392d3c",
+    "index": 38,
+    "age": 26,
+    "gender": "male",
+    "username": "Carrie",
+    "dateJoined": "2022-06-17",
+    "organization": "NIMON",
+    "email": "carriehays@nimon.com",
+    "phoneNumber": "(855) 486-2975",
+    "address": "677 Conover Street, Rivers, American Samoa, 547",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Leonor Oliver",
+    "BVN": 7173668281,
+    "tier": 2,
+    "accountBalance": 8902499.5939,
+    "accountNumber": 1941727735,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 38,
+      "officeEmail": "leonoroliver@nimon.com",
+      "monthlyIncome": "1436.1904 - 18091.8253",
+      "loanRepayment": 95740.0476
+    },
+    "socials": {
+      "twitter": "@Gutierrez_Vazquez",
+      "facebook": "Blanche Workman",
+      "instagram": "#Cunningham-Sparks"
+    },
+    "guarantors": [
+      {
+        "fullName": "Hammond Rojas",
+        "phoneNumber": "(899) 491-3905",
+        "email": "hammondrojas@nimon.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Tamika Gonzalez",
+        "phoneNumber": "(969) 522-3248",
+        "email": "tamikagonzalez@nimon.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Amparo Britt",
+        "phoneNumber": "(879) 498-2769",
+        "email": "amparobritt@nimon.com",
+        "relationship": "Uncle"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981654564369137b7415",
+    "index": 39,
+    "age": 22,
+    "gender": "female",
+    "username": "Brooks",
+    "dateJoined": "2014-02-23",
+    "organization": "PERMADYNE",
+    "email": "brooksbritt@permadyne.com",
+    "phoneNumber": "(982) 469-3755",
+    "address": "669 Wyckoff Avenue, Dellview, Virgin Islands, 3511",
+    "status": "Active",
+    "isActive": true,
+    "name": "Rosales Wiggins",
+    "BVN": 4029359301,
+    "tier": 2,
+    "accountBalance": 7944796.2183,
+    "accountNumber": 4549720326,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 39,
+      "officeEmail": "rosaleswiggins@permadyne.com",
+      "monthlyIncome": "1682.8445 - 8416.3616",
+      "loanRepayment": 41729.468
+    },
+    "socials": {
+      "twitter": "@Abby_Riggs",
+      "facebook": "Gale Bray",
+      "instagram": "#Aguilar-Holder"
+    },
+    "guarantors": [
+      {
+        "fullName": "Aurelia Harvey",
+        "phoneNumber": "(844) 558-3101",
+        "email": "aureliaharvey@permadyne.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Jane Nieves",
+        "phoneNumber": "(879) 570-3483",
+        "email": "janenieves@permadyne.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Myrtle Cook",
+        "phoneNumber": "(878) 554-3954",
+        "email": "myrtlecook@permadyne.com",
+        "relationship": "Mother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816e346e92c1f65c011",
+    "index": 40,
+    "age": 25,
+    "gender": "female",
+    "username": "Goodwin",
+    "dateJoined": "2018-06-29",
+    "organization": "QUINTITY",
+    "email": "goodwincook@quintity.com",
+    "phoneNumber": "(820) 426-2518",
+    "address": "414 Beaumont Street, Henrietta, Montana, 1284",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Mejia Duke",
+    "BVN": 135391087,
+    "tier": 2,
+    "accountBalance": 4907059.6617,
+    "accountNumber": 3002459982,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 40,
+      "officeEmail": "mejiaduke@quintity.com",
+      "monthlyIncome": "892.9092 - 19253.7126",
+      "loanRepayment": 25800.5625
+    },
+    "socials": {
+      "twitter": "@Betsy_Kaufman",
+      "facebook": "Kerry Battle",
+      "instagram": "#Sophia-Russo"
+    },
+    "guarantors": [
+      {
+        "fullName": "Madden Moody",
+        "phoneNumber": "(965) 527-3923",
+        "email": "maddenmoody@quintity.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Wade Odom",
+        "phoneNumber": "(954) 490-2055",
+        "email": "wadeodom@quintity.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Lynne Head",
+        "phoneNumber": "(929) 502-3692",
+        "email": "lynnehead@quintity.com",
+        "relationship": "Cousin"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816187eaf73a6dd0ba6",
+    "index": 41,
+    "age": 30,
+    "gender": "female",
+    "username": "Carpenter",
+    "dateJoined": "2023-05-19",
+    "organization": "SPLINX",
+    "email": "carpenterhead@splinx.com",
+    "phoneNumber": "(928) 527-3607",
+    "address": "640 Gain Court, Delwood, Guam, 1845",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Church Velez",
+    "BVN": 8758805652,
+    "tier": 3,
+    "accountBalance": 8496886.0868,
+    "accountNumber": 5262678602,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 41,
+      "officeEmail": "churchvelez@splinx.com",
+      "monthlyIncome": "2604.6674 - 11194.4896",
+      "loanRepayment": 21492.3383
+    },
+    "socials": {
+      "twitter": "@Fischer_Small",
+      "facebook": "Pearson Hayes",
+      "instagram": "#Brandi-Mcpherson"
+    },
+    "guarantors": [
+      {
+        "fullName": "Holder Franco",
+        "phoneNumber": "(803) 551-2639",
+        "email": "holderfranco@splinx.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Janice Ballard",
+        "phoneNumber": "(964) 462-2250",
+        "email": "janiceballard@splinx.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Naomi Bean",
+        "phoneNumber": "(827) 474-3939",
+        "email": "naomibean@splinx.com",
+        "relationship": "Mother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98160b4b805a9a694191",
+    "index": 42,
+    "age": 29,
+    "gender": "female",
+    "username": "Carolyn",
+    "dateJoined": "2015-08-13",
+    "organization": "KEENGEN",
+    "email": "carolynbean@keengen.com",
+    "phoneNumber": "(922) 539-2334",
+    "address": "890 Judge Street, Robinette, Oregon, 4665",
+    "status": "Active",
+    "isActive": true,
+    "name": "Shannon Rogers",
+    "BVN": 56187621,
+    "tier": 1,
+    "accountBalance": 675275.6106,
+    "accountNumber": 5880189713,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 42,
+      "officeEmail": "shannonrogers@keengen.com",
+      "monthlyIncome": "725.7114 - 15003.8988",
+      "loanRepayment": 57746.6607
+    },
+    "socials": {
+      "twitter": "@Mccullough_Bowers",
+      "facebook": "Reeves Mcmillan",
+      "instagram": "#Ewing-Yang"
+    },
+    "guarantors": [
+      {
+        "fullName": "Norris Wade",
+        "phoneNumber": "(979) 422-2489",
+        "email": "norriswade@keengen.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Allison Marsh",
+        "phoneNumber": "(855) 514-3052",
+        "email": "allisonmarsh@keengen.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Mccray Ochoa",
+        "phoneNumber": "(900) 581-2996",
+        "email": "mccrayochoa@keengen.com",
+        "relationship": "Cousin"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98169237e95e26af47ce",
+    "index": 43,
+    "age": 39,
+    "gender": "male",
+    "username": "Terrie",
+    "dateJoined": "2014-12-31",
+    "organization": "XEREX",
+    "email": "terrieochoa@xerex.com",
+    "phoneNumber": "(923) 581-2196",
+    "address": "494 Cox Place, Woodlands, Ohio, 4442",
+    "status": "Pending",
+    "isActive": false,
+    "name": "Henry Galloway",
+    "BVN": 6448476552,
+    "tier": 5,
+    "accountBalance": 5644445.1604,
+    "accountNumber": 8278704871,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 43,
+      "officeEmail": "henrygalloway@xerex.com",
+      "monthlyIncome": "358.3 - 14372.6531",
+      "loanRepayment": 43982.6169
+    },
+    "socials": {
+      "twitter": "@Ayala_Hopper",
+      "facebook": "Nola Alexander",
+      "instagram": "#Hyde-Weiss"
+    },
+    "guarantors": [
+      {
+        "fullName": "Ester Bridges",
+        "phoneNumber": "(958) 522-3450",
+        "email": "esterbridges@xerex.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Gillespie Glass",
+        "phoneNumber": "(902) 461-2888",
+        "email": "gillespieglass@xerex.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Deborah Kramer",
+        "phoneNumber": "(846) 584-3411",
+        "email": "deborahkramer@xerex.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816a8873cdf515ac589",
+    "index": 44,
+    "age": 26,
+    "gender": "female",
+    "username": "Kayla",
+    "dateJoined": "2019-10-19",
+    "organization": "TURNLING",
+    "email": "kaylakramer@turnling.com",
+    "phoneNumber": "(946) 530-2849",
+    "address": "747 Greene Avenue, Helen, Wisconsin, 9085",
+    "status": "Pending",
+    "isActive": false,
+    "name": "Arnold Cross",
+    "BVN": 1733599909,
+    "tier": 4,
+    "accountBalance": 6499816.5196,
+    "accountNumber": 8826670688,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 44,
+      "officeEmail": "arnoldcross@turnling.com",
+      "monthlyIncome": "1125.9293 - 17697.6308",
+      "loanRepayment": 75093.0261
+    },
+    "socials": {
+      "twitter": "@Marks_Navarro",
+      "facebook": "Johnson Mercado",
+      "instagram": "#Burnett-Ingram"
+    },
+    "guarantors": [
+      {
+        "fullName": "Mcbride Silva",
+        "phoneNumber": "(939) 595-2717",
+        "email": "mcbridesilva@turnling.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Olga Fry",
+        "phoneNumber": "(873) 543-3977",
+        "email": "olgafry@turnling.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Concetta Patel",
+        "phoneNumber": "(855) 402-3235",
+        "email": "concettapatel@turnling.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98163a6dc1344630b585",
+    "index": 45,
+    "age": 35,
+    "gender": "female",
+    "username": "Vinson",
+    "dateJoined": "2020-09-07",
+    "organization": "CRUSTATIA",
+    "email": "vinsonpatel@crustatia.com",
+    "phoneNumber": "(808) 410-3368",
+    "address": "669 Hancock Street, Fulford, Delaware, 5130",
+    "status": "Blacklisted",
+    "isActive": false,
+    "name": "Alexander Landry",
+    "BVN": 2909543459,
+    "tier": 1,
+    "accountBalance": 4170085.6084,
+    "accountNumber": 3023901008,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 45,
+      "officeEmail": "alexanderlandry@crustatia.com",
+      "monthlyIncome": "2177.3907 - 7252.2084",
+      "loanRepayment": 55087.8899
+    },
+    "socials": {
+      "twitter": "@Maricela_Nunez",
+      "facebook": "Jordan Nielsen",
+      "instagram": "#Nettie-Gamble"
+    },
+    "guarantors": [
+      {
+        "fullName": "Medina Barnett",
+        "phoneNumber": "(949) 553-3088",
+        "email": "medinabarnett@crustatia.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Meadows Levine",
+        "phoneNumber": "(847) 440-3301",
+        "email": "meadowslevine@crustatia.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Simon Jacobson",
+        "phoneNumber": "(894) 592-2418",
+        "email": "simonjacobson@crustatia.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816a3ffb287fb9fe08e",
+    "index": 46,
+    "age": 20,
+    "gender": "male",
+    "username": "Corine",
+    "dateJoined": "2020-12-21",
+    "organization": "FLUMBO",
+    "email": "corinejacobson@flumbo.com",
+    "phoneNumber": "(888) 560-3821",
+    "address": "959 Stratford Road, Callaghan, Maine, 4336",
+    "status": "Active",
+    "isActive": false,
+    "name": "Susanna Skinner",
+    "BVN": 6150291034,
+    "tier": 5,
+    "accountBalance": 754348.3312,
+    "accountNumber": 1525778788,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 46,
+      "officeEmail": "susannaskinner@flumbo.com",
+      "monthlyIncome": "1141.7338 - 14538.1168",
+      "loanRepayment": 30944.2491
+    },
+    "socials": {
+      "twitter": "@Sonja_Morales",
+      "facebook": "Bowen Salas",
+      "instagram": "#Vargas-Wilkins"
+    },
+    "guarantors": [
+      {
+        "fullName": "May Blair",
+        "phoneNumber": "(975) 521-2531",
+        "email": "mayblair@flumbo.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Hanson Reyes",
+        "phoneNumber": "(932) 457-2368",
+        "email": "hansonreyes@flumbo.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Catalina Perry",
+        "phoneNumber": "(900) 448-2802",
+        "email": "catalinaperry@flumbo.com",
+        "relationship": "Uncle"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816d4ab9084cca6811d",
+    "index": 47,
+    "age": 37,
+    "gender": "female",
+    "username": "Tamra",
+    "dateJoined": "2019-08-14",
+    "organization": "SPORTAN",
+    "email": "tamraperry@sportan.com",
+    "phoneNumber": "(974) 457-2499",
+    "address": "293 Ide Court, Whitehaven, Nebraska, 8083",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Isabella Browning",
+    "BVN": 3039663321,
+    "tier": 4,
+    "accountBalance": 6960711.2189,
+    "accountNumber": 4970908786,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 47,
+      "officeEmail": "isabellabrowning@sportan.com",
+      "monthlyIncome": "199.5192 - 10603.7927",
+      "loanRepayment": 34582.9724
+    },
+    "socials": {
+      "twitter": "@Petra_Norton",
+      "facebook": "Katina Mcclain",
+      "instagram": "#Barron-Wilkerson"
+    },
+    "guarantors": [
+      {
+        "fullName": "Beatrice Deleon",
+        "phoneNumber": "(884) 461-2588",
+        "email": "beatricedeleon@sportan.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Gay Estrada",
+        "phoneNumber": "(916) 563-3411",
+        "email": "gayestrada@sportan.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Dollie Holcomb",
+        "phoneNumber": "(898) 409-3281",
+        "email": "dollieholcomb@sportan.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98161fb4928f45d75d09",
+    "index": 48,
+    "age": 39,
+    "gender": "female",
+    "username": "Pugh",
+    "dateJoined": "2022-02-08",
+    "organization": "NEPTIDE",
+    "email": "pughholcomb@neptide.com",
+    "phoneNumber": "(948) 401-3811",
+    "address": "527 Aviation Road, Homestead, Florida, 9669",
+    "status": "Active",
+    "isActive": true,
+    "name": "Ann Potts",
+    "BVN": 5528082827,
+    "tier": 1,
+    "accountBalance": 711365.2349,
+    "accountNumber": 3634103577,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 48,
+      "officeEmail": "annpotts@neptide.com",
+      "monthlyIncome": "3370.1193 - 8001.158",
+      "loanRepayment": 12763.0957
+    },
+    "socials": {
+      "twitter": "@Stacie_Downs",
+      "facebook": "Hancock Sloan",
+      "instagram": "#Copeland-Buchanan"
+    },
+    "guarantors": [
+      {
+        "fullName": "Farley Hutchinson",
+        "phoneNumber": "(976) 526-3128",
+        "email": "farleyhutchinson@neptide.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Levine Mitchell",
+        "phoneNumber": "(985) 458-3773",
+        "email": "levinemitchell@neptide.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Carey Stuart",
+        "phoneNumber": "(968) 541-2572",
+        "email": "careystuart@neptide.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816549fe8688e08e78d",
+    "index": 49,
+    "age": 24,
+    "gender": "female",
+    "username": "Thelma",
+    "dateJoined": "2023-11-01",
+    "organization": "BRAINCLIP",
+    "email": "thelmastuart@brainclip.com",
+    "phoneNumber": "(925) 469-2670",
+    "address": "703 Seigel Street, Trexlertown, Virginia, 8497",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Danielle Cervantes",
+    "BVN": 2725845741,
+    "tier": 1,
+    "accountBalance": 8294760.3231,
+    "accountNumber": 7389810122,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Polytechnic",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 49,
+      "officeEmail": "daniellecervantes@brainclip.com",
+      "monthlyIncome": "3457.2657 - 13943.2452",
+      "loanRepayment": 27870.824
+    },
+    "socials": {
+      "twitter": "@Black_Cole",
+      "facebook": "Hooper Allison",
+      "instagram": "#Roth-Rodgers"
+    },
+    "guarantors": [
+      {
+        "fullName": "Daisy Wilder",
+        "phoneNumber": "(990) 426-3298",
+        "email": "daisywilder@brainclip.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Lewis Floyd",
+        "phoneNumber": "(988) 506-3128",
+        "email": "lewisfloyd@brainclip.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Huffman Atkinson",
+        "phoneNumber": "(841) 475-2706",
+        "email": "huffmanatkinson@brainclip.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98168bfa67160b723d80",
+    "index": 50,
+    "age": 23,
+    "gender": "male",
+    "username": "Josie",
+    "dateJoined": "2023-05-06",
+    "organization": "DIGIAL",
+    "email": "josieatkinson@digial.com",
+    "phoneNumber": "(821) 584-3097",
+    "address": "673 Kings Hwy, Moquino, Pennsylvania, 6956",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Francis Neal",
+    "BVN": 4142768473,
+    "tier": 3,
+    "accountBalance": 6722145.0212,
+    "accountNumber": 7772644309,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 50,
+      "officeEmail": "francisneal@digial.com",
+      "monthlyIncome": "2910.8449 - 18034.3726",
+      "loanRepayment": 39735.7543
+    },
+    "socials": {
+      "twitter": "@Marquita_Gates",
+      "facebook": "Kirk Curry",
+      "instagram": "#Floyd-Sullivan"
+    },
+    "guarantors": [
+      {
+        "fullName": "Ellison Cantrell",
+        "phoneNumber": "(988) 518-3948",
+        "email": "ellisoncantrell@digial.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Cameron Mcfarland",
+        "phoneNumber": "(885) 466-3021",
+        "email": "cameronmcfarland@digial.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Janine Hardin",
+        "phoneNumber": "(806) 453-3101",
+        "email": "janinehardin@digial.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816354331cfc5299277",
+    "index": 51,
+    "age": 29,
+    "gender": "female",
+    "username": "Saundra",
+    "dateJoined": "2020-06-16",
+    "organization": "MARVANE",
+    "email": "saundrahardin@marvane.com",
+    "phoneNumber": "(844) 474-2533",
+    "address": "660 Bay Parkway, Dowling, South Carolina, 8174",
+    "status": "Blacklisted",
+    "isActive": false,
+    "name": "Tisha Dickerson",
+    "BVN": 7801107961,
+    "tier": 2,
+    "accountBalance": 5008964.3752,
+    "accountNumber": 1742067474,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 51,
+      "officeEmail": "tishadickerson@marvane.com",
+      "monthlyIncome": "3164.6732 - 11045.2766",
+      "loanRepayment": 25028.5001
+    },
+    "socials": {
+      "twitter": "@Chen_Pace",
+      "facebook": "Hodges Salinas",
+      "instagram": "#Henson-Blevins"
+    },
+    "guarantors": [
+      {
+        "fullName": "Jenny Higgins",
+        "phoneNumber": "(942) 529-2648",
+        "email": "jennyhiggins@marvane.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Jeri Cochran",
+        "phoneNumber": "(871) 564-3555",
+        "email": "jericochran@marvane.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Strickland Romero",
+        "phoneNumber": "(886) 498-3177",
+        "email": "stricklandromero@marvane.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816de06a80f2b35f16f",
+    "index": 52,
+    "age": 29,
+    "gender": "male",
+    "username": "Letitia",
+    "dateJoined": "2020-02-18",
+    "organization": "VERAQ",
+    "email": "letitiaromero@veraq.com",
+    "phoneNumber": "(990) 408-2521",
+    "address": "663 Batchelder Street, Chemung, Hawaii, 630",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Wheeler Moran",
+    "BVN": 2911817936,
+    "tier": 5,
+    "accountBalance": 5172755.1231,
+    "accountNumber": 2999176339,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 52,
+      "officeEmail": "wheelermoran@veraq.com",
+      "monthlyIncome": "1445.3279 - 18527.0862",
+      "loanRepayment": 37451.5653
+    },
+    "socials": {
+      "twitter": "@Joni_Middleton",
+      "facebook": "Addie Ward",
+      "instagram": "#Vicky-Christensen"
+    },
+    "guarantors": [
+      {
+        "fullName": "Ollie Walters",
+        "phoneNumber": "(946) 447-2178",
+        "email": "olliewalters@veraq.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Mcknight Ramos",
+        "phoneNumber": "(815) 476-2197",
+        "email": "mcknightramos@veraq.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Howe Spencer",
+        "phoneNumber": "(897) 559-3298",
+        "email": "howespencer@veraq.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98162986997e55d2a892",
+    "index": 53,
+    "age": 32,
+    "gender": "male",
+    "username": "Genevieve",
+    "dateJoined": "2015-11-25",
+    "organization": "AUTOMON",
+    "email": "genevievespencer@automon.com",
+    "phoneNumber": "(833) 458-2152",
+    "address": "382 Raleigh Place, Onton, Texas, 1437",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Christi Rice",
+    "BVN": 3770868468,
+    "tier": 5,
+    "accountBalance": 454272.7858,
+    "accountNumber": 2856124399,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 53,
+      "officeEmail": "christirice@automon.com",
+      "monthlyIncome": "157.5564 - 11237.0103",
+      "loanRepayment": 30499.2328
+    },
+    "socials": {
+      "twitter": "@Warner_Day",
+      "facebook": "Kinney Ruiz",
+      "instagram": "#Calderon-Graves"
+    },
+    "guarantors": [
+      {
+        "fullName": "Dora Pennington",
+        "phoneNumber": "(938) 587-2266",
+        "email": "dorapennington@automon.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Randall Tanner",
+        "phoneNumber": "(972) 567-2495",
+        "email": "randalltanner@automon.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Meyers Mckenzie",
+        "phoneNumber": "(824) 426-2129",
+        "email": "meyersmckenzie@automon.com",
+        "relationship": "Cousin"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981627db421034089a98",
+    "index": 54,
+    "age": 33,
+    "gender": "male",
+    "username": "Harding",
+    "dateJoined": "2018-07-28",
+    "organization": "SCENTRIC",
+    "email": "hardingmckenzie@scentric.com",
+    "phoneNumber": "(857) 520-3097",
+    "address": "212 Oriental Boulevard, Lafferty, Missouri, 6810",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Sabrina Cherry",
+    "BVN": 8871604985,
+    "tier": 4,
+    "accountBalance": 7570973.0643,
+    "accountNumber": 6263156283,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 54,
+      "officeEmail": "sabrinacherry@scentric.com",
+      "monthlyIncome": "764.3426 - 16664.8772",
+      "loanRepayment": 31779.8879
+    },
+    "socials": {
+      "twitter": "@Richard_Caldwell",
+      "facebook": "Melva Juarez",
+      "instagram": "#Marie-Martinez"
+    },
+    "guarantors": [
+      {
+        "fullName": "Desiree Stout",
+        "phoneNumber": "(932) 502-2120",
+        "email": "desireestout@scentric.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Evangelina Bates",
+        "phoneNumber": "(855) 562-3788",
+        "email": "evangelinabates@scentric.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Flowers Walker",
+        "phoneNumber": "(984) 462-2399",
+        "email": "flowerswalker@scentric.com",
+        "relationship": "Uncle"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98165e08b8a3d003a855",
+    "index": 55,
+    "age": 26,
+    "gender": "male",
+    "username": "Gonzalez",
+    "dateJoined": "2015-04-26",
+    "organization": "KYAGURU",
+    "email": "gonzalezwalker@kyaguru.com",
+    "phoneNumber": "(882) 495-2416",
+    "address": "155 Plymouth Street, Delco, District Of Columbia, 1473",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Jodie Bennett",
+    "BVN": 5830413060,
+    "tier": 1,
+    "accountBalance": 1265606.3274,
+    "accountNumber": 3873510071,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Fintech",
+      "durationOfEmployment": 55,
+      "officeEmail": "jodiebennett@kyaguru.com",
+      "monthlyIncome": "2562.563 - 17748.7546",
+      "loanRepayment": 15262.5495
+    },
+    "socials": {
+      "twitter": "@Ferrell_Chaney",
+      "facebook": "Noemi Wall",
+      "instagram": "#Virgie-Weeks"
+    },
+    "guarantors": [
+      {
+        "fullName": "Latasha Kim",
+        "phoneNumber": "(885) 485-2469",
+        "email": "latashakim@kyaguru.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Carney Conrad",
+        "phoneNumber": "(860) 491-3921",
+        "email": "carneyconrad@kyaguru.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Gomez Schmidt",
+        "phoneNumber": "(932) 528-2248",
+        "email": "gomezschmidt@kyaguru.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816ad4e4dee91cd694c",
+    "index": 56,
+    "age": 21,
+    "gender": "male",
+    "username": "Mcfadden",
+    "dateJoined": "2016-07-25",
+    "organization": "LINGOAGE",
+    "email": "mcfaddenschmidt@lingoage.com",
+    "phoneNumber": "(858) 409-2633",
+    "address": "724 Times Placez, Iberia, Marshall Islands, 9844",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Camacho Reed",
+    "BVN": 8073911716,
+    "tier": 4,
+    "accountBalance": 6141606.0847,
+    "accountNumber": 9715611950,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "I.T",
+      "durationOfEmployment": 56,
+      "officeEmail": "camachoreed@lingoage.com",
+      "monthlyIncome": "2373.6755 - 11709.5952",
+      "loanRepayment": 50378.954
+    },
+    "socials": {
+      "twitter": "@Maryanne_Roberts",
+      "facebook": "Clarke Montgomery",
+      "instagram": "#Glover-Park"
+    },
+    "guarantors": [
+      {
+        "fullName": "Evans Rosales",
+        "phoneNumber": "(815) 425-3671",
+        "email": "evansrosales@lingoage.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Tiffany Serrano",
+        "phoneNumber": "(914) 408-3877",
+        "email": "tiffanyserrano@lingoage.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Mooney Lane",
+        "phoneNumber": "(801) 466-3440",
+        "email": "mooneylane@lingoage.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816bbaa33f68a38d8e2",
+    "index": 57,
+    "age": 30,
+    "gender": "male",
+    "username": "Alba",
+    "dateJoined": "2014-01-03",
+    "organization": "ZAJ",
+    "email": "albalane@zaj.com",
+    "phoneNumber": "(873) 446-3233",
+    "address": "981 Lloyd Court, Harold, North Dakota, 9829",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Carroll Bond",
+    "BVN": 204088170,
+    "tier": 3,
+    "accountBalance": 3640492.2826,
+    "accountNumber": 8145961652,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 57,
+      "officeEmail": "carrollbond@zaj.com",
+      "monthlyIncome": "1145.1645 - 13587.7519",
+      "loanRepayment": 53164.0573
+    },
+    "socials": {
+      "twitter": "@Marian_Davidson",
+      "facebook": "Durham Barr",
+      "instagram": "#Stewart-Tate"
+    },
+    "guarantors": [
+      {
+        "fullName": "Tanya Hartman",
+        "phoneNumber": "(884) 550-3080",
+        "email": "tanyahartman@zaj.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Powell Fisher",
+        "phoneNumber": "(812) 569-3855",
+        "email": "powellfisher@zaj.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Hudson Lloyd",
+        "phoneNumber": "(963) 437-2783",
+        "email": "hudsonlloyd@zaj.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816491e8a9e86b0a360",
+    "index": 58,
+    "age": 34,
+    "gender": "male",
+    "username": "Mercedes",
+    "dateJoined": "2021-01-11",
+    "organization": "INTERODEO",
+    "email": "mercedeslloyd@interodeo.com",
+    "phoneNumber": "(856) 541-2715",
+    "address": "956 Ashford Street, Loma, Idaho, 4595",
+    "status": "Active",
+    "isActive": false,
+    "name": "Madeline Hines",
+    "BVN": 7182064343,
+    "tier": 4,
+    "accountBalance": 3152996.8515,
+    "accountNumber": 7538603716,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "I.T",
+      "durationOfEmployment": 58,
+      "officeEmail": "madelinehines@interodeo.com",
+      "monthlyIncome": "3896.8604 - 19658.9768",
+      "loanRepayment": 14930.7719
+    },
+    "socials": {
+      "twitter": "@Tessa_Page",
+      "facebook": "Gill Lang",
+      "instagram": "#Marsha-Mcguire"
+    },
+    "guarantors": [
+      {
+        "fullName": "Rocha Parsons",
+        "phoneNumber": "(960) 502-3092",
+        "email": "rochaparsons@interodeo.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Ila Grant",
+        "phoneNumber": "(932) 566-2779",
+        "email": "ilagrant@interodeo.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Campbell Shields",
+        "phoneNumber": "(874) 414-2142",
+        "email": "campbellshields@interodeo.com",
+        "relationship": "Mother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816263876680b8e0a19",
+    "index": 59,
+    "age": 20,
+    "gender": "male",
+    "username": "Hampton",
+    "dateJoined": "2019-05-21",
+    "organization": "EMERGENT",
+    "email": "hamptonshields@emergent.com",
+    "phoneNumber": "(827) 404-2133",
+    "address": "288 Prince Street, Nescatunga, South Dakota, 3795",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Cash Larsen",
+    "BVN": 4863950564,
+    "tier": 5,
+    "accountBalance": 2718311.7708,
+    "accountNumber": 9826657264,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 59,
+      "officeEmail": "cashlarsen@emergent.com",
+      "monthlyIncome": "528.7388 - 15840.4524",
+      "loanRepayment": 60201.9645
+    },
+    "socials": {
+      "twitter": "@Catherine_Tucker",
+      "facebook": "Leslie Conley",
+      "instagram": "#Annie-Gould"
+    },
+    "guarantors": [
+      {
+        "fullName": "Carol Conway",
+        "phoneNumber": "(841) 558-3180",
+        "email": "carolconway@emergent.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Olson Mccormick",
+        "phoneNumber": "(933) 581-2191",
+        "email": "olsonmccormick@emergent.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Kellie Sharp",
+        "phoneNumber": "(979) 527-3345",
+        "email": "kelliesharp@emergent.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98160201c8d86d480e7d",
+    "index": 60,
+    "age": 30,
+    "gender": "female",
+    "username": "Latonya",
+    "dateJoined": "2022-02-04",
+    "organization": "NAVIR",
+    "email": "latonyasharp@navir.com",
+    "phoneNumber": "(838) 480-2808",
+    "address": "883 Withers Street, Odessa, Illinois, 868",
+    "status": "Blacklisted",
+    "isActive": false,
+    "name": "Melton Carr",
+    "BVN": 8324398094,
+    "tier": 1,
+    "accountBalance": 9428240.5658,
+    "accountNumber": 7944737695,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 60,
+      "officeEmail": "meltoncarr@navir.com",
+      "monthlyIncome": "955.6729 - 19828.1436",
+      "loanRepayment": 38770.935
+    },
+    "socials": {
+      "twitter": "@Brock_Sims",
+      "facebook": "England Byers",
+      "instagram": "#Carly-Walter"
+    },
+    "guarantors": [
+      {
+        "fullName": "Mccall Garrett",
+        "phoneNumber": "(976) 524-2337",
+        "email": "mccallgarrett@navir.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Luisa Roach",
+        "phoneNumber": "(963) 493-2935",
+        "email": "luisaroach@navir.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Joann Sandoval",
+        "phoneNumber": "(902) 405-3533",
+        "email": "joannsandoval@navir.com",
+        "relationship": "Father"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98165808678d34b5694a",
+    "index": 61,
+    "age": 27,
+    "gender": "female",
+    "username": "Isabel",
+    "dateJoined": "2014-02-12",
+    "organization": "NETERIA",
+    "email": "isabelsandoval@neteria.com",
+    "phoneNumber": "(886) 410-2408",
+    "address": "638 Sedgwick Street, Crown, Massachusetts, 7496",
+    "status": "Active",
+    "isActive": false,
+    "name": "Golden Giles",
+    "BVN": 5200838740,
+    "tier": 1,
+    "accountBalance": 4397317.0728,
+    "accountNumber": 4319746406,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "Polytechnic",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 61,
+      "officeEmail": "goldengiles@neteria.com",
+      "monthlyIncome": "2213.0113 - 5460.8896",
+      "loanRepayment": 60438.5153
+    },
+    "socials": {
+      "twitter": "@Quinn_Mills",
+      "facebook": "Rios Harding",
+      "instagram": "#Beatriz-Baird"
+    },
+    "guarantors": [
+      {
+        "fullName": "Hardin Mcdonald",
+        "phoneNumber": "(890) 400-3403",
+        "email": "hardinmcdonald@neteria.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Ina Blackwell",
+        "phoneNumber": "(874) 545-3481",
+        "email": "inablackwell@neteria.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Moody Morris",
+        "phoneNumber": "(901) 406-2820",
+        "email": "moodymorris@neteria.com",
+        "relationship": "Friend"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816292a06141366aa14",
+    "index": 62,
+    "age": 39,
+    "gender": "male",
+    "username": "Ada",
+    "dateJoined": "2020-08-25",
+    "organization": "PEARLESEX",
+    "email": "adamorris@pearlesex.com",
+    "phoneNumber": "(890) 408-3514",
+    "address": "526 Village Court, Davenport, North Carolina, 7953",
+    "status": "Active",
+    "isActive": true,
+    "name": "Willie Herman",
+    "BVN": 5816665120,
+    "tier": 1,
+    "accountBalance": 1334016.4213,
+    "accountNumber": 6536571415,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 62,
+      "officeEmail": "willieherman@pearlesex.com",
+      "monthlyIncome": "702.7278 - 4734.545",
+      "loanRepayment": 84420.0874
+    },
+    "socials": {
+      "twitter": "@Craig_Harrell",
+      "facebook": "Mia Cotton",
+      "instagram": "#Rosa-Travis"
+    },
+    "guarantors": [
+      {
+        "fullName": "Hallie Cooley",
+        "phoneNumber": "(882) 575-2404",
+        "email": "halliecooley@pearlesex.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Barry Lynn",
+        "phoneNumber": "(832) 430-2269",
+        "email": "barrylynn@pearlesex.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Slater Hebert",
+        "phoneNumber": "(908) 544-2300",
+        "email": "slaterhebert@pearlesex.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98168e7b364e914a3ce5",
+    "index": 63,
+    "age": 31,
+    "gender": "male",
+    "username": "Rosella",
+    "dateJoined": "2016-01-01",
+    "organization": "MUSAPHICS",
+    "email": "rosellahebert@musaphics.com",
+    "phoneNumber": "(885) 436-3023",
+    "address": "895 Crawford Avenue, Evergreen, Minnesota, 7949",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Finley Carpenter",
+    "BVN": 2507682601,
+    "tier": 5,
+    "accountBalance": 8172648.1837,
+    "accountNumber": 8501917153,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Fintech",
+      "durationOfEmployment": 63,
+      "officeEmail": "finleycarpenter@musaphics.com",
+      "monthlyIncome": "3444.4697 - 18458.4489",
+      "loanRepayment": 76118.1304
+    },
+    "socials": {
+      "twitter": "@Rachelle_Fernandez",
+      "facebook": "Matilda Rush",
+      "instagram": "#Kristen-Harrington"
+    },
+    "guarantors": [
+      {
+        "fullName": "Rodriquez Mcbride",
+        "phoneNumber": "(809) 536-3414",
+        "email": "rodriquezmcbride@musaphics.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Hickman Ferguson",
+        "phoneNumber": "(917) 460-3393",
+        "email": "hickmanferguson@musaphics.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Bell Riley",
+        "phoneNumber": "(896) 404-2495",
+        "email": "bellriley@musaphics.com",
+        "relationship": "Cousin"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816b77fa9fc8bf0bbaf",
+    "index": 64,
+    "age": 27,
+    "gender": "male",
+    "username": "Nicholson",
+    "dateJoined": "2023-07-04",
+    "organization": "EARWAX",
+    "email": "nicholsonriley@earwax.com",
+    "phoneNumber": "(976) 524-3311",
+    "address": "655 Dewitt Avenue, Eastvale, Oklahoma, 2315",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Dolly Chang",
+    "BVN": 4566726585,
+    "tier": 4,
+    "accountBalance": 5804065.3367,
+    "accountNumber": 4639559581,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 64,
+      "officeEmail": "dollychang@earwax.com",
+      "monthlyIncome": "2998.5886 - 7474.8571",
+      "loanRepayment": 21340.9507
+    },
+    "socials": {
+      "twitter": "@Conley_Mcgee",
+      "facebook": "Dolores Todd",
+      "instagram": "#Gabrielle-Howell"
+    },
+    "guarantors": [
+      {
+        "fullName": "Montoya Young",
+        "phoneNumber": "(819) 582-3265",
+        "email": "montoyayoung@earwax.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Cathryn Hayden",
+        "phoneNumber": "(957) 419-3263",
+        "email": "cathrynhayden@earwax.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Horne Maynard",
+        "phoneNumber": "(892) 405-2609",
+        "email": "hornemaynard@earwax.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816cd5687f8be03fb6c",
+    "index": 65,
+    "age": 39,
+    "gender": "male",
+    "username": "Mercer",
+    "dateJoined": "2022-03-07",
+    "organization": "KAGE",
+    "email": "mercermaynard@kage.com",
+    "phoneNumber": "(880) 516-2650",
+    "address": "543 Milford Street, Sylvanite, Maryland, 7849",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Dee Ashley",
+    "BVN": 4967423442,
+    "tier": 4,
+    "accountBalance": 295843.188,
+    "accountNumber": 519682605,
+    "bankName": "Union",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "I.T",
+      "durationOfEmployment": 65,
+      "officeEmail": "deeashley@kage.com",
+      "monthlyIncome": "748.8099 - 10565.2588",
+      "loanRepayment": 63219.8317
+    },
+    "socials": {
+      "twitter": "@Dudley_Snow",
+      "facebook": "Fitzpatrick Ford",
+      "instagram": "#Nona-Stokes"
+    },
+    "guarantors": [
+      {
+        "fullName": "Dominique Sampson",
+        "phoneNumber": "(872) 455-3998",
+        "email": "dominiquesampson@kage.com",
+        "relationship": "Son"
+      },
+      {
+        "fullName": "Rosalyn Osborn",
+        "phoneNumber": "(889) 589-2481",
+        "email": "rosalynosborn@kage.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Daphne Drake",
+        "phoneNumber": "(879) 461-2957",
+        "email": "daphnedrake@kage.com",
+        "relationship": "Father"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98166a68a4861291e539",
+    "index": 66,
+    "age": 31,
+    "gender": "female",
+    "username": "Jolene",
+    "dateJoined": "2022-11-23",
+    "organization": "PHEAST",
+    "email": "jolenedrake@pheast.com",
+    "phoneNumber": "(941) 457-2607",
+    "address": "580 Huntington Street, Beyerville, Kansas, 9834",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Johns Dickson",
+    "BVN": 4137619428,
+    "tier": 4,
+    "accountBalance": 6319532.5549,
+    "accountNumber": 7992619052,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 66,
+      "officeEmail": "johnsdickson@pheast.com",
+      "monthlyIncome": "2933.6131 - 15347.4769",
+      "loanRepayment": 84780.5633
+    },
+    "socials": {
+      "twitter": "@Elliott_Marks",
+      "facebook": "Mckee Suarez",
+      "instagram": "#Jarvis-Wagner"
+    },
+    "guarantors": [
+      {
+        "fullName": "Ellen Church",
+        "phoneNumber": "(886) 479-2441",
+        "email": "ellenchurch@pheast.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Patty Heath",
+        "phoneNumber": "(995) 463-3827",
+        "email": "pattyheath@pheast.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Woods Hull",
+        "phoneNumber": "(866) 575-2336",
+        "email": "woodshull@pheast.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816d584230e88794c19",
+    "index": 67,
+    "age": 30,
+    "gender": "male",
+    "username": "Whitney",
+    "dateJoined": "2023-01-31",
+    "organization": "COMTEST",
+    "email": "whitneyhull@comtest.com",
+    "phoneNumber": "(916) 526-2341",
+    "address": "873 Stuyvesant Avenue, Baker, New Jersey, 271",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Gonzales Jefferson",
+    "BVN": 5976018340,
+    "tier": 2,
+    "accountBalance": 5674712.4935,
+    "accountNumber": 5843902596,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "Polytechnic",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 67,
+      "officeEmail": "gonzalesjefferson@comtest.com",
+      "monthlyIncome": "530.0814 - 9064.7585",
+      "loanRepayment": 4036.8064
+    },
+    "socials": {
+      "twitter": "@Faith_Mcmahon",
+      "facebook": "Randi Goodwin",
+      "instagram": "#Wendi-Frank"
+    },
+    "guarantors": [
+      {
+        "fullName": "Olsen Mcdowell",
+        "phoneNumber": "(937) 502-2603",
+        "email": "olsenmcdowell@comtest.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Drake Perez",
+        "phoneNumber": "(990) 497-2502",
+        "email": "drakeperez@comtest.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Bates Roman",
+        "phoneNumber": "(967) 447-3051",
+        "email": "batesroman@comtest.com",
+        "relationship": "Uncle"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816c3fb52c5ad65698b",
+    "index": 68,
+    "age": 37,
+    "gender": "male",
+    "username": "Gwen",
+    "dateJoined": "2022-04-06",
+    "organization": "IDEGO",
+    "email": "gwenroman@idego.com",
+    "phoneNumber": "(823) 589-3860",
+    "address": "758 Varick Avenue, Fairhaven, Rhode Island, 3592",
+    "status": "Pending",
+    "isActive": true,
+    "name": "Lorrie Newman",
+    "BVN": 1829353118,
+    "tier": 5,
+    "accountBalance": 1349033.6014,
+    "accountNumber": 2578351804,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Personal Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Banking",
+      "durationOfEmployment": 68,
+      "officeEmail": "lorrienewman@idego.com",
+      "monthlyIncome": "1318.9763 - 10651.5191",
+      "loanRepayment": 44687.1277
+    },
+    "socials": {
+      "twitter": "@Lenora_Bass",
+      "facebook": "Shepard Trevino",
+      "instagram": "#Bruce-Wheeler"
+    },
+    "guarantors": [
+      {
+        "fullName": "Hilary Moore",
+        "phoneNumber": "(990) 420-3499",
+        "email": "hilarymoore@idego.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Wiggins Acosta",
+        "phoneNumber": "(868) 423-2107",
+        "email": "wigginsacosta@idego.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Hoover Haynes",
+        "phoneNumber": "(984) 515-3502",
+        "email": "hooverhaynes@idego.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816b1cf3e2f1ba2c8e1",
+    "index": 69,
+    "age": 26,
+    "gender": "male",
+    "username": "Courtney",
+    "dateJoined": "2018-07-26",
+    "organization": "FILODYNE",
+    "email": "courtneyhaynes@filodyne.com",
+    "phoneNumber": "(809) 469-2095",
+    "address": "129 Etna Street, Franklin, Northern Mariana Islands, 6141",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Dotson Woodward",
+    "BVN": 6135757070,
+    "tier": 2,
+    "accountBalance": 97220.2452,
+    "accountNumber": 9508156498,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 69,
+      "officeEmail": "dotsonwoodward@filodyne.com",
+      "monthlyIncome": "864.7022 - 11191.7008",
+      "loanRepayment": 85248.4946
+    },
+    "socials": {
+      "twitter": "@Melendez_Harrison",
+      "facebook": "Mueller Hernandez",
+      "instagram": "#Fleming-Rosa"
+    },
+    "guarantors": [
+      {
+        "fullName": "Hartman Sharpe",
+        "phoneNumber": "(879) 540-3748",
+        "email": "hartmansharpe@filodyne.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Ellis Acevedo",
+        "phoneNumber": "(946) 401-3713",
+        "email": "ellisacevedo@filodyne.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Dionne Thornton",
+        "phoneNumber": "(949) 415-3504",
+        "email": "dionnethornton@filodyne.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981682e27fe7b2a92a0f",
+    "index": 70,
+    "age": 36,
+    "gender": "female",
+    "username": "Huff",
+    "dateJoined": "2017-01-30",
+    "organization": "UTARA",
+    "email": "huffthornton@utara.com",
+    "phoneNumber": "(908) 441-3744",
+    "address": "807 Metrotech Courtr, Wells, Tennessee, 3656",
+    "status": "Pending",
+    "isActive": false,
+    "name": "Shelly Key",
+    "BVN": 474239608,
+    "tier": 4,
+    "accountBalance": 5088316.3621,
+    "accountNumber": 3003537190,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Entrepreneur",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 70,
+      "officeEmail": "shellykey@utara.com",
+      "monthlyIncome": "1368.6351 - 4970.0783",
+      "loanRepayment": 60142.5286
+    },
+    "socials": {
+      "twitter": "@Antonia_Bradley",
+      "facebook": "Dean Haley",
+      "instagram": "#Callahan-Whitley"
+    },
+    "guarantors": [
+      {
+        "fullName": "Darcy Barton",
+        "phoneNumber": "(878) 447-3518",
+        "email": "darcybarton@utara.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Atkinson Holt",
+        "phoneNumber": "(843) 473-2268",
+        "email": "atkinsonholt@utara.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Julia Morse",
+        "phoneNumber": "(960) 407-2470",
+        "email": "juliamorse@utara.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816316b82312614282f",
+    "index": 71,
+    "age": 27,
+    "gender": "female",
+    "username": "Hicks",
+    "dateJoined": "2017-06-01",
+    "organization": "TECHMANIA",
+    "email": "hicksmorse@techmania.com",
+    "phoneNumber": "(872) 510-2964",
+    "address": "438 Nova Court, Sattley, Iowa, 6835",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Giles Mathis",
+    "BVN": 816971370,
+    "tier": 4,
+    "accountBalance": 781721.7422,
+    "accountNumber": 8889492152,
+    "bankName": "Access",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "High School",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 71,
+      "officeEmail": "gilesmathis@techmania.com",
+      "monthlyIncome": "206.8091 - 16421.6423",
+      "loanRepayment": 60008.4447
+    },
+    "socials": {
+      "twitter": "@Obrien_Parker",
+      "facebook": "Alston Kent",
+      "instagram": "#Aida-Wolf"
+    },
+    "guarantors": [
+      {
+        "fullName": "Torres Rasmussen",
+        "phoneNumber": "(947) 434-3503",
+        "email": "torresrasmussen@techmania.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Lola Strickland",
+        "phoneNumber": "(991) 421-3149",
+        "email": "lolastrickland@techmania.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Simpson West",
+        "phoneNumber": "(953) 559-3579",
+        "email": "simpsonwest@techmania.com",
+        "relationship": "Father"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98162e6c96f5db5fccf8",
+    "index": 72,
+    "age": 32,
+    "gender": "male",
+    "username": "Perkins",
+    "dateJoined": "2021-03-06",
+    "organization": "DIGIRANG",
+    "email": "perkinswest@digirang.com",
+    "phoneNumber": "(825) 599-3946",
+    "address": "629 Fanchon Place, Waterford, California, 3266",
+    "status": "Blacklisted",
+    "isActive": true,
+    "name": "Gould Carlson",
+    "BVN": 9126581583,
+    "tier": 4,
+    "accountBalance": 3205981.9785,
+    "accountNumber": 4114027297,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 72,
+      "officeEmail": "gouldcarlson@digirang.com",
+      "monthlyIncome": "216.4206 - 14979.4733",
+      "loanRepayment": 84064.5526
+    },
+    "socials": {
+      "twitter": "@Patrick_Mccray",
+      "facebook": "Hensley Villarreal",
+      "instagram": "#Susie-Short"
+    },
+    "guarantors": [
+      {
+        "fullName": "Ball Price",
+        "phoneNumber": "(952) 600-3200",
+        "email": "ballprice@digirang.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Meghan Stewart",
+        "phoneNumber": "(876) 543-3755",
+        "email": "meghanstewart@digirang.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Knowles Sykes",
+        "phoneNumber": "(892) 490-2325",
+        "email": "knowlessykes@digirang.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981665fd6b429355e7c2",
+    "index": 73,
+    "age": 31,
+    "gender": "male",
+    "username": "Schultz",
+    "dateJoined": "2020-02-03",
+    "organization": "ENERVATE",
+    "email": "schultzsykes@enervate.com",
+    "phoneNumber": "(947) 570-2365",
+    "address": "921 Bush Street, Cliff, West Virginia, 3085",
+    "status": "Inactive",
+    "isActive": true,
+    "name": "Kristi Newton",
+    "BVN": 8039670740,
+    "tier": 4,
+    "accountBalance": 951141.3824,
+    "accountNumber": 8644657771,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Semi-Employed",
+      "sectorOfEmployment": "Teaching",
+      "durationOfEmployment": 73,
+      "officeEmail": "kristinewton@enervate.com",
+      "monthlyIncome": "1645.4717 - 5800.5869",
+      "loanRepayment": 60014.563
+    },
+    "socials": {
+      "twitter": "@Shari_Barrera",
+      "facebook": "Witt Best",
+      "instagram": "#Joyce-Ayala"
+    },
+    "guarantors": [
+      {
+        "fullName": "Adrian Copeland",
+        "phoneNumber": "(853) 527-2275",
+        "email": "adriancopeland@enervate.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Chang Carrillo",
+        "phoneNumber": "(904) 536-2488",
+        "email": "changcarrillo@enervate.com",
+        "relationship": "Uncle"
+      },
+      {
+        "fullName": "Miranda Jacobs",
+        "phoneNumber": "(971) 516-2977",
+        "email": "mirandajacobs@enervate.com",
+        "relationship": "Uncle"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98161973946203d5f7c7",
+    "index": 74,
+    "age": 39,
+    "gender": "male",
+    "username": "Spears",
+    "dateJoined": "2017-04-07",
+    "organization": "YOGASM",
+    "email": "spearsjacobs@yogasm.com",
+    "phoneNumber": "(851) 528-2545",
+    "address": "759 Clarendon Road, Hinsdale, Washington, 6836",
+    "status": "Blacklisted",
+    "isActive": false,
+    "name": "Mcguire Francis",
+    "BVN": 2313811465,
+    "tier": 1,
+    "accountBalance": 9908936.4871,
+    "accountNumber": 7935372756,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "College",
+      "employmentStatus": "Unemployed",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 74,
+      "officeEmail": "mcguirefrancis@yogasm.com",
+      "monthlyIncome": "2888.1945 - 6522.0185",
+      "loanRepayment": 32130.3265
+    },
+    "socials": {
+      "twitter": "@Deirdre_Knapp",
+      "facebook": "Foster Contreras",
+      "instagram": "#Amanda-Lee"
+    },
+    "guarantors": [
+      {
+        "fullName": "Patel Hopkins",
+        "phoneNumber": "(868) 461-2567",
+        "email": "patelhopkins@yogasm.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Roseann Delaney",
+        "phoneNumber": "(987) 600-2262",
+        "email": "roseanndelaney@yogasm.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Geraldine Salazar",
+        "phoneNumber": "(860) 447-3470",
+        "email": "geraldinesalazar@yogasm.com",
+        "relationship": "Son"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e981677cf7b5a3973fcb9",
+    "index": 75,
+    "age": 37,
+    "gender": "female",
+    "username": "Odessa",
+    "dateJoined": "2025-04-27",
+    "organization": "NETAGY",
+    "email": "odessasalazar@netagy.com",
+    "phoneNumber": "(866) 415-2242",
+    "address": "152 Hale Avenue, Lopezo, Puerto Rico, 3881",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Mitzi Warner",
+    "BVN": 7913460656,
+    "tier": 4,
+    "accountBalance": 9543293.8561,
+    "accountNumber": 9217180461,
+    "bankName": "Providus",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "Diploma",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Agriculture",
+      "durationOfEmployment": 75,
+      "officeEmail": "mitziwarner@netagy.com",
+      "monthlyIncome": "2303.9106 - 6686.1171",
+      "loanRepayment": 94095.2558
+    },
+    "socials": {
+      "twitter": "@Eddie_Hunter",
+      "facebook": "Madelyn Parrish",
+      "instagram": "#Queen-Wise"
+    },
+    "guarantors": [
+      {
+        "fullName": "Clarice Wright",
+        "phoneNumber": "(999) 584-2047",
+        "email": "claricewright@netagy.com",
+        "relationship": "Father"
+      },
+      {
+        "fullName": "Rowena Vinson",
+        "phoneNumber": "(917) 524-2661",
+        "email": "rowenavinson@netagy.com",
+        "relationship": "Brother"
+      },
+      {
+        "fullName": "Mathews Garcia",
+        "phoneNumber": "(999) 406-3978",
+        "email": "mathewsgarcia@netagy.com",
+        "relationship": "Uncle"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816e10f48eac69f58b4",
+    "index": 76,
+    "age": 39,
+    "gender": "male",
+    "username": "Nichole",
+    "dateJoined": "2017-02-28",
+    "organization": "NEWCUBE",
+    "email": "nicholegarcia@newcube.com",
+    "phoneNumber": "(831) 482-3484",
+    "address": "943 Dodworth Street, Summertown, New York, 6885",
+    "status": "Blacklisted",
+    "isActive": false,
+    "name": "Campos Guthrie",
+    "BVN": 6868551796,
+    "tier": 2,
+    "accountBalance": 8378778.5222,
+    "accountNumber": 829237104,
+    "bankName": "UBA",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "None",
+      "typeOfResidence": "Living with Friends"
+    },
+    "employment": {
+      "levelOfEducation": "M.sc",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 76,
+      "officeEmail": "camposguthrie@newcube.com",
+      "monthlyIncome": "994.7575 - 16288.0436",
+      "loanRepayment": 81652.6155
+    },
+    "socials": {
+      "twitter": "@Hawkins_Miles",
+      "facebook": "Georgette Morrison",
+      "instagram": "#Cynthia-Dudley"
+    },
+    "guarantors": [
+      {
+        "fullName": "Yang Daniel",
+        "phoneNumber": "(864) 503-3707",
+        "email": "yangdaniel@newcube.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Mullen Hess",
+        "phoneNumber": "(961) 587-2600",
+        "email": "mullenhess@newcube.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Rush Erickson",
+        "phoneNumber": "(993) 533-2012",
+        "email": "rusherickson@newcube.com",
+        "relationship": "Brother"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e9816cc54ff6c8b624532",
+    "index": 77,
+    "age": 20,
+    "gender": "male",
+    "username": "Hoffman",
+    "dateJoined": "2021-10-14",
+    "organization": "HYDROCOM",
+    "email": "hoffmanerickson@hydrocom.com",
+    "phoneNumber": "(986) 552-3711",
+    "address": "906 Howard Avenue, Muir, Nevada, 3092",
+    "status": "Inactive",
+    "isActive": false,
+    "name": "Nunez Pruitt",
+    "BVN": 5529974000,
+    "tier": 1,
+    "accountBalance": 2590106.4414,
+    "accountNumber": 9636420195,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Single",
+      "children": "Yes",
+      "typeOfResidence": "Parents Apartment"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "I.T",
+      "durationOfEmployment": 77,
+      "officeEmail": "nunezpruitt@hydrocom.com",
+      "monthlyIncome": "2605.6854 - 8310.9888",
+      "loanRepayment": 83758.5093
+    },
+    "socials": {
+      "twitter": "@Doreen_Washington",
+      "facebook": "James Bowman",
+      "instagram": "#Laurie-Barber"
+    },
+    "guarantors": [
+      {
+        "fullName": "Frances Gross",
+        "phoneNumber": "(905) 566-3574",
+        "email": "francesgross@hydrocom.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Leta Huff",
+        "phoneNumber": "(828) 594-2099",
+        "email": "letahuff@hydrocom.com",
+        "relationship": "Cousin"
+      },
+      {
+        "fullName": "Daniel Sears",
+        "phoneNumber": "(805) 440-3818",
+        "email": "danielsears@hydrocom.com",
+        "relationship": "Father"
+      }
+    ]
+  },
+  {
+    "_id": "6a1e98161aa2c449c6f92a41",
+    "index": 78,
+    "age": 36,
+    "gender": "male",
+    "username": "Avis",
+    "dateJoined": "2018-07-15",
+    "organization": "ACRUEX",
+    "email": "avissears@acruex.com",
+    "phoneNumber": "(896) 465-2006",
+    "address": "410 Adelphi Street, Tryon, Wyoming, 5024",
+    "status": "Active",
+    "isActive": true,
+    "name": "Freda Davis",
+    "BVN": 5700608810,
+    "tier": 3,
+    "accountBalance": 6995754.7894,
+    "accountNumber": 206199780,
+    "bankName": "Stanbic IBTC",
+    "personal": {
+      "maritalStatus": "Married",
+      "children": "Yes",
+      "typeOfResidence": "Homeless"
+    },
+    "employment": {
+      "levelOfEducation": "B.Sc",
+      "employmentStatus": "Employed",
+      "sectorOfEmployment": "Engineering",
+      "durationOfEmployment": 78,
+      "officeEmail": "fredadavis@acruex.com",
+      "monthlyIncome": "559.3515 - 19233.8599",
+      "loanRepayment": 14943.3972
+    },
+    "socials": {
+      "twitter": "@Stephanie_Crane",
+      "facebook": "Judy Wilcox",
+      "instagram": "#Cain-Swanson"
+    },
+    "guarantors": [
+      {
+        "fullName": "Velasquez Cobb",
+        "phoneNumber": "(838) 590-3127",
+        "email": "velasquezcobb@acruex.com",
+        "relationship": "Mother"
+      },
+      {
+        "fullName": "Howell Chase",
+        "phoneNumber": "(834) 449-2270",
+        "email": "howellchase@acruex.com",
+        "relationship": "Friend"
+      },
+      {
+        "fullName": "Melissa Love",
+        "phoneNumber": "(997) 467-3024",
+        "email": "melissalove@acruex.com",
+        "relationship": "Brother"
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+@use "sass:color";
+@use '../css/variables' as *;
+
+
+.dashboard-layout {
+  min-height: 100vh;
+  background: $body-bg;
+
+  &__body {
+    display: flex;
+    padding-top: $header-height;
+    min-height: 100vh;
+  }
+
+  &__main {
+    flex: 1;
+    margin-left: $sidebar-width;
+    min-height: calc(100vh - #{$header-height});
+    padding: 40px 30px;
+  }
+
+  &__content {
+    max-width: 100%;
+  }
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 500;
+  color: $primary-dark;
+  margin-bottom: 40px;
+  font-family: $font-family-primary;
+}
+
+@media (max-width: $breakpoint-tablet) {
+.dashboard-layout {
+  background: none;
+  &__main {
+    margin-left: 70px;
+    width: calc(100% - 70px);
+  }
+  
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: $primary-dark;
+}
+}

@@ -1,0 +1,104 @@
+@use "sass:color";
+@use '../css/variables' as *;
+.overlay {
+  position: fixed;
+  inset: 0;
+//   background: rgba(0, 0, 0, 0.25);
+  z-index: 999;
+}
+
+.modal {
+  position: absolute;
+  width: 270px;
+  background: #fff;
+  border-radius: 4px;
+  padding: 30px 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+  font-family: $font-family-primary;
+
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #545f7d;
+    font-weight: 500;
+  }
+
+  input,
+  select {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #dbe0ea;
+    border-radius: 8px;
+    outline: none;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.resetBtn {
+  flex: 1;
+  border: 1px solid #545f7d;
+  background: white;
+  border-radius: 8px;
+  height: 40px;
+}
+
+.filterBtn {
+  flex: 1;
+  border: none;
+  background: #39cdcc;
+  color: white;
+  border-radius: 8px;
+  height: 40px;
+}
+
+@media (max-width: $breakpoint-tablet) {
+    .modal {
+        width: 160px;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .formGroup {
+        margin-bottom: 10px;
+        label {
+            font-size: 10px;
+             margin-bottom: 4px;
+        }
+        input,
+        select {
+            height: 20px;
+        }
+    }
+    .actions {
+        gap: 8px;
+        margin-top: 20px;
+    }
+    .resetBtn {
+        height: 30px;
+        font-size: 10px;    
+    }
+    .filterBtn {
+        height: 30px;
+        font-size: 10px;    
+    }
+}

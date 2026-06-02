@@ -1,0 +1,8 @@
+{
+    "stats": [
+    { "id": 1, "label": "USERS", "value": "2,453", "icon": "users" },
+    { "id": 2, "label": "ACTIVE USERS", "value": "2,453", "icon": "active_users" },
+    { "id": 3, "label": "USERS WITH LOANS", "value": "12,453", "icon": "loans" },
+    { "id": 4, "label": "USERS WITH SAVINGS", "value": "102,453", "icon": "savings" }
+  ]
+}
